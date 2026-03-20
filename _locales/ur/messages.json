@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "ویب ویڈیوز، HLS سٹریمز اور لائیو کنٹینٹ کو کیپچر اور ڈاؤن لوڈ کریں۔"
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS اور سٹریمنگ ویڈیو ڈاؤن لوڈر"
+   },
+   "modal_record": {
+      "message": "ریکارڈ"
+   },
+   "modal_record_end": {
+      "message": "ختم"
+   },
+   "modal_record_start": {
+      "message": "شروع"
+   },
+   "popup_disable": {
+      "message": "معذرت، ہم اس صفحے سے ویڈیو ڈاؤن لوڈ نہیں کر سکتے۔"
+   },
+   "popup_disable_detail": {
+      "message": "مزید جانیں"
+   },
+   "popup_home": {
+      "message": "ہوم"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "کوئی دستیاب ویڈیو نہیں ملا!"
+   },
+   "popup_inject_capture_off": {
+      "message": "اس سائٹ کے لیے کنٹینٹ پر مبنی کیپچر فعال ہے"
+   },
+   "popup_inject_capture_on": {
+      "message": "اس سائٹ کے لیے کنٹینٹ پر مبنی کیپچر فعال کریں"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "کچھ خاص قسم کی m3u8 پلے لسٹس خودکار طور پر شناخت نہیں ہو سکتیں! اس آپشن کو فعال کرنے سے صفحے کے کنٹینٹ سے شناخت ممکن ہو جاتی ہے (اگر دستیاب ہو)۔ نوٹ: اگر یہ آپشن کام نہیں کرتا، تو زیادہ سسٹم ریسورس استعمال سے بچنے کے لیے اسے بند کر دیں!"
+   },
+   "popup_item_block": {
+      "message": "اس ڈومین سے تمام وسائل فلٹر کریں"
+   },
+   "popup_item_block_error": {
+      "message": "آپ صرف 30 ڈومینز تک بلاک کر سکتے ہیں!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "تصدیق"
+   },
+   "popup_item_block_modal_content": {
+      "message": "کیا آپ واقعی اس ڈومین سے تمام وسائل بلاک کرنا چاہتے ہیں؟ بلاک کرنے کے بعد، آپ سیٹنگز میں اس آپشن کو منظم کر سکتے ہیں۔"
+   },
+   "popup_item_block_modal_title": {
+      "message": "ڈومین بلاک کریں"
+   },
+   "popup_item_block_success": {
+      "message": "ڈومین کامیابی سے بلاک ہو گیا!"
+   },
+   "popup_item_copy": {
+      "message": "لنک کاپی کریں"
+   },
+   "popup_item_copy_error": {
+      "message": "کاپی ناکام!"
+   },
+   "popup_item_copy_success": {
+      "message": "کامیابی سے کاپی ہوا!"
+   },
+   "popup_item_download": {
+      "message": "ڈاؤن لوڈ"
+   },
+   "popup_item_play": {
+      "message": "پیش نظارہ چلائیں"
+   },
+   "popup_no_resource": {
+      "message": "کوئی وسائل نہیں"
+   },
+   "popup_no_resource_bottom": {
+      "message": "اگر آپ کا ہدف میڈیا فہرست میں نہیں ہے یا ڈاؤن لوڈ ناکام ہے، تو آپ مندرجہ ذیل حل آزما سکتے ہیں۔"
+   },
+   "popup_no_resource_lead": {
+      "message": "کچھ ویڈیوز کو شناخت ہونے سے پہلے چلانا شروع کرنا پڑ سکتا ہے۔ اگر پلے بیک شروع ہونے کے بعد بھی ویڈیو کیپچر نہیں ہوتا، تو ریکارڈ کرنے کی کوشش کریں۔"
+   },
+   "popup_option": {
+      "message": "سیٹنگز"
+   },
+   "popup_option_block": {
+      "message": "ڈومین بلاک کریں"
+   },
+   "popup_option_block_empty": {
+      "message": "کوئی بلاک شدہ ڈومین نہیں"
+   },
+   "popup_option_setup_success": {
+      "message": "سیٹنگز کامیابی سے محفوظ ہوئیں!"
+   },
+   "popup_option_size": {
+      "message": "سائز فلٹر"
+   },
+   "popup_option_size_max": {
+      "message": "اعلیٰ حد"
+   },
+   "popup_option_size_min": {
+      "message": "کم حد"
+   },
+   "popup_option_size_tooltip": {
+      "message": "کم حد سے کم یا اعلیٰ حد سے زیادہ سائز والے وسائل کیپچر نہیں ہوں گے۔ یونٹ KB ہے۔ کوئی حد نہ رکھنے کے لیے 0 سیٹ کریں۔"
+   },
+   "popup_option_tip": {
+      "message": "ٹپ سیٹنگز"
+   },
+   "popup_option_tip_block": {
+      "message": "ڈومین بلاک کرتے وقت ٹپ دکھائیں"
+   },
+   "popup_option_tooltip": {
+      "message": "مندرجہ ذیل ڈومینز سے وسائل کیپچر نہیں ہوں گے"
+   },
+   "popup_play_tip": {
+      "message": "کچھ ویڈیوز اگر نہ چلائے جائیں تو کیپچر نہیں ہو سکتے۔"
+   },
+   "popup_record": {
+      "message": "ریکارڈ"
+   },
+   "popup_record_mode": {
+      "message": "ریکارڈنگ موڈ"
+   },
+   "popup_record_mode_default": {
+      "message": "ڈیفالٹ موڈ کے طور پر سیٹ کریں"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "اگلی بار اس ویب سائٹ پر ویڈیو ریکارڈ کرتے وقت، اوپر منتخب کردہ موڈ ڈیفالٹ کے طور پر استعمال ہوگا۔"
+   },
+   "popup_record_mode_error_tips": {
+      "message": "براہ کرم ایک ریکارڈنگ موڈ منتخب کریں"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (بفر موڈ)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "پلیئر کا بفر ریکارڈ کرتا ہے۔ اس کا فائدہ یہ ہے کہ آپ پلے بیک تیز کر کے اور بفر سیگمنٹس چھوڑ کر ریکارڈنگ کا عمل تیز کر سکتے ہیں۔ اس کا نقصان کمزور مطابقت ہے، اور یہ خاص ڈھانچے والے میڈیا سٹریمز کو صحیح طریقے سے ہینڈل نہیں کر سکتا۔"
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (اسکرین ریکارڈنگ موڈ)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "پلیئر کی اسکرین اور آواز ریکارڈ کرتا ہے۔ MSE سے بہتر مطابقت رکھتا ہے، لیکن اس کا نقصان یہ ہے کہ آپ پلے بیک تیز کر کے یا بفر سیگمنٹس چھوڑ کر ریکارڈنگ کا عمل تیز نہیں کر سکتے۔ لائیو سٹریمز اور ایسے ویڈیوز کے لیے تجویز کیا جاتا ہے جو MSE سے ریکارڈ نہیں ہو سکتے۔"
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "موڈ تبدیل کریں"
+   },
+   "popup_record_no_media_tips": {
+      "message": "کوئی ریکارڈ کے قابل ویڈیو نہیں ملا۔ اگر ویڈیو موجود ہے اور چلایا جا سکتا ہے، تو چیک کریں کہ ویڈیو میوٹ تو نہیں اور آواز آن کریں!"
+   },
+   "popup_record_start": {
+      "message": "ریکارڈنگ شروع کریں"
+   }
+}

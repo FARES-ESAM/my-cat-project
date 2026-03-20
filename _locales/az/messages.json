@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "Veb videolarını, HLS axınlarını və canlı məzmunu tutun və endirin."
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS və Axın Video Endiricisi"
+   },
+   "modal_record": {
+      "message": "Qeyd et"
+   },
+   "modal_record_end": {
+      "message": "Son"
+   },
+   "modal_record_start": {
+      "message": "Başla"
+   },
+   "popup_disable": {
+      "message": "Üzr istəyirik, bu səhifədən video endirə bilmirik."
+   },
+   "popup_disable_detail": {
+      "message": "Daha çox öyrən"
+   },
+   "popup_home": {
+      "message": "Ev"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "Heç bir mövcud video tapılmadı!"
+   },
+   "popup_inject_capture_off": {
+      "message": "Məzmun əsaslı tutma bu sayt üçün aktivdir"
+   },
+   "popup_inject_capture_on": {
+      "message": "Bu sayt üçün məzmun əsaslı tutmanı aktiv et"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "Bəzi xüsusi m3u8 pleylist növləri avtomatik tanınmaya bilər! Bu seçimi aktiv etmək səhifə məzmunundan tanımağa imkan verir (əgər mövcuddursa). Qeyd: Əgər bu seçim işləmirsə, əlavə sistem resurslarından istifadəni qarşısını almaq üçün onu söndürün!"
+   },
+   "popup_item_block": {
+      "message": "Bu domendən bütün resursları süz"
+   },
+   "popup_item_block_error": {
+      "message": "Yalnız 30 domenə qədər blok edə bilərsiniz!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "Təsdiq et"
+   },
+   "popup_item_block_modal_content": {
+      "message": "Bu domendən bütün resursları blok etmək istədiyinizə əminsiniz? Blok edildikdən sonra, bu seçimi parametrlərdə idarə edə bilərsiniz."
+   },
+   "popup_item_block_modal_title": {
+      "message": "Domeni Blok Et"
+   },
+   "popup_item_block_success": {
+      "message": "Domen uğurla blok edildi!"
+   },
+   "popup_item_copy": {
+      "message": "Linki Kopyala"
+   },
+   "popup_item_copy_error": {
+      "message": "Kopyalama uğursuz oldu!"
+   },
+   "popup_item_copy_success": {
+      "message": "Uğurla kopyalandı!"
+   },
+   "popup_item_download": {
+      "message": "Endir"
+   },
+   "popup_item_play": {
+      "message": "Önizləməni Oynat"
+   },
+   "popup_no_resource": {
+      "message": "Resurs yoxdur"
+   },
+   "popup_no_resource_bottom": {
+      "message": "Əgər hədəf medianız siyahıda yoxdursa və ya onu endirə bilmirsinizsə, aşağıdakı həlləri sınaya bilərsiniz."
+   },
+   "popup_no_resource_lead": {
+      "message": "Bəzi videolar tanınmadan əvvəl oynatılmağa başlamalı ola bilər. Əgər oynatma başladıqdan sonra video hələ də tutulmayıbsa, qeyd etməyi sınayın."
+   },
+   "popup_option": {
+      "message": "Parametrlər"
+   },
+   "popup_option_block": {
+      "message": "Domeni Blok Et"
+   },
+   "popup_option_block_empty": {
+      "message": "Blok edilmiş domenlər yoxdur"
+   },
+   "popup_option_setup_success": {
+      "message": "Parametrlər uğurla saxlanıldı!"
+   },
+   "popup_option_size": {
+      "message": "Ölçü Süzgəci"
+   },
+   "popup_option_size_max": {
+      "message": "Yuxarı Hədd"
+   },
+   "popup_option_size_min": {
+      "message": "Aşağı Hədd"
+   },
+   "popup_option_size_tooltip": {
+      "message": "Aşağı həddən aşağı və ya yuxarı həddən yuxarı ölçüləri olan resurslər tutulmayacaq. Vahid KB-dir. Hədd olmadan üçün 0 qoyun."
+   },
+   "popup_option_tip": {
+      "message": "Məsləhət Parametrləri"
+   },
+   "popup_option_tip_block": {
+      "message": "Domenləri blok edərkən məsləhət göstər"
+   },
+   "popup_option_tooltip": {
+      "message": "Aşağıdakı domenlərdən resurslər tutulmayacaq"
+   },
+   "popup_play_tip": {
+      "message": "Bəzi videolar oynadılmasa tutulmaya bilər."
+   },
+   "popup_record": {
+      "message": "Qeyd et"
+   },
+   "popup_record_mode": {
+      "message": "Qeyd Rejimi"
+   },
+   "popup_record_mode_default": {
+      "message": "Standart Rejim olaraq Təyin Et"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "Bu veb saytda videoları növbəti dəfə qeyd edərkən, burada seçilən rejim standart olaraq istifadə olunacaq."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "Zəhmət olmasa qeyd rejimini seçin"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (Bufer Rejimi)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "Oynadıcının buferini qeyd edir. Üstünlüyü oynatmanı sürətləndirmək və bufer seqmentlərini atlayaraq qeyd prosesini sürətləndirə bilməsidir. Çatışmazlığı zəif uyğunluq və xüsusi strukturlu media axınlarını yaxşı idarə edə bilməməsidir."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (Ekran Qeyd Rejimi)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "Oynadıcının ekranını və səsini qeyd edir. MSE-dən daha yaxşı uyğunluğa malikdir, lakin çatışmazlığı oynatmanı sürətləndirmək və ya bufer seqmentlərini atlayaraq qeyd prosesini sürətləndirə bilməməsidir. Canlı axınlar və MSE ilə qeyd edilə bilməyən videolar üçün tövsiyə olunur."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "Rejimi Dəyiş"
+   },
+   "popup_record_no_media_tips": {
+      "message": "Qeyd edilə bilən video tapılmadı. Əgər video mövcuddursa və oynadıla bilirsə, videonun səssiz olmadığını yoxlayın və səsi açın!"
+   },
+   "popup_record_start": {
+      "message": "Qeydi Başlat"
+   }
+}

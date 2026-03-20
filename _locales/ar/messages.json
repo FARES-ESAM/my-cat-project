@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "التقط وحمّل مقاطع الفيديو من الويب وتدفقات HLS والمحتوى المباشر."
+   },
+   "manifest_name": {
+      "message": "CatVid - محمل فيديو HLS والبث المباشر"
+   },
+   "modal_record": {
+      "message": "تسجيل"
+   },
+   "modal_record_end": {
+      "message": "إنهاء"
+   },
+   "modal_record_start": {
+      "message": "بدء"
+   },
+   "popup_disable": {
+      "message": "عذراً، لا يمكننا تحميل الفيديو من هذه الصفحة."
+   },
+   "popup_disable_detail": {
+      "message": "تعلم المزيد"
+   },
+   "popup_home": {
+      "message": "الرئيسية"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "لم يتم العثور على فيديو متاح!"
+   },
+   "popup_inject_capture_off": {
+      "message": "التقاط المحتوى مُفعّل لهذا الموقع"
+   },
+   "popup_inject_capture_on": {
+      "message": "تفعيل التقاط المحتوى لهذا الموقع"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "قد لا يتم اكتشاف أنواع معينة من قوائم m3u8 تلقائياً! تفعيل هذا الخيار يسمح بالاكتشاف من محتوى الصفحة (إذا كان متاحاً). ملاحظة: إذا لم يعمل هذا الخيار، أوقفه لتجنب استهلاك المزيد من موارد النظام!"
+   },
+   "popup_item_block": {
+      "message": "تصفية جميع الموارد من هذا النطاق"
+   },
+   "popup_item_block_error": {
+      "message": "يمكنك حظر ما يصل إلى 30 نطاقاً فقط!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "تأكيد"
+   },
+   "popup_item_block_modal_content": {
+      "message": "هل أنت متأكد من أنك تريد حظر جميع الموارد من هذا النطاق؟ بعد الحظر، يمكنك إدارة هذا الخيار في الإعدادات."
+   },
+   "popup_item_block_modal_title": {
+      "message": "حظر النطاق"
+   },
+   "popup_item_block_success": {
+      "message": "تم حظر النطاق بنجاح!"
+   },
+   "popup_item_copy": {
+      "message": "نسخ الرابط"
+   },
+   "popup_item_copy_error": {
+      "message": "فشل النسخ!"
+   },
+   "popup_item_copy_success": {
+      "message": "تم النسخ بنجاح!"
+   },
+   "popup_item_download": {
+      "message": "تحميل"
+   },
+   "popup_item_play": {
+      "message": "معاينة التشغيل"
+   },
+   "popup_no_resource": {
+      "message": "لا توجد موارد"
+   },
+   "popup_no_resource_bottom": {
+      "message": "إذا لم تكن الوسائط المستهدفة مدرجة أو فشل تحميلها، يمكنك تجربة الحلول التالية."
+   },
+   "popup_no_resource_lead": {
+      "message": "قد تحتاج بعض مقاطع الفيديو إلى بدء التشغيل قبل أن يتم اكتشافها. إذا لم يتم التقاط الفيديو بعد بدء التشغيل، جرب التسجيل."
+   },
+   "popup_option": {
+      "message": "الإعدادات"
+   },
+   "popup_option_block": {
+      "message": "حظر النطاق"
+   },
+   "popup_option_block_empty": {
+      "message": "لا توجد نطاقات محظورة"
+   },
+   "popup_option_setup_success": {
+      "message": "تم حفظ الإعدادات بنجاح!"
+   },
+   "popup_option_size": {
+      "message": "مرشح الحجم"
+   },
+   "popup_option_size_max": {
+      "message": "الحد الأعلى"
+   },
+   "popup_option_size_min": {
+      "message": "الحد الأدنى"
+   },
+   "popup_option_size_tooltip": {
+      "message": "الموارد ذات الأحجام أقل من الحد الأدنى أو أعلى من الحد الأعلى لن يتم التقاطها. الوحدة هي كيلوبايت. اضبط على 0 لعدم وجود حد."
+   },
+   "popup_option_tip": {
+      "message": "إعدادات النصائح"
+   },
+   "popup_option_tip_block": {
+      "message": "إظهار نصيحة عند حظر النطاقات"
+   },
+   "popup_option_tooltip": {
+      "message": "الموارد من النطاقات التالية لن يتم التقاطها"
+   },
+   "popup_play_tip": {
+      "message": "قد لا يتم التقاط بعض مقاطع الفيديو إذا لم يتم تشغيلها."
+   },
+   "popup_record": {
+      "message": "تسجيل"
+   },
+   "popup_record_mode": {
+      "message": "وضع التسجيل"
+   },
+   "popup_record_mode_default": {
+      "message": "تعيين كوضع افتراضي"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "عند تسجيل مقاطع الفيديو على هذا الموقع في المرة القادمة، سيتم استخدام الوضع المحدد أعلاه افتراضياً."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "يرجى اختيار وضع التسجيل"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (وضع المخزن المؤقت)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "يسجل مخزن المشغل المؤقت. ميزته أنه يمكنك تسريع عملية التسجيل عن طريق تسريع التشغيل وتخطي أجزاء المخزن المؤقت. عيبه هو ضعف التوافق، وقد لا يتعامل بشكل صحيح مع تدفقات الوسائط ذات الهياكل الخاصة."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (وضع تسجيل الشاشة)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "يسجل شاشة وصوت المشغل. له توافق أفضل من MSE، لكن عيبه أنه لا يمكنك تسريع عملية التسجيل عن طريق تسريع التشغيل أو تخطي أجزاء المخزن المؤقت. يُنصح به للبث المباشر ومقاطع الفيديو التي لا يمكن تسجيلها باستخدام MSE."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "تبديل الوضع"
+   },
+   "popup_record_no_media_tips": {
+      "message": "لم يتم اكتشاف فيديو قابل للتسجيل. إذا كان الفيديو موجوداً وقابلاً للتشغيل، تحقق من أن الفيديو غير مكتوم وقم بإلغاء كتم الصوت!"
+   },
+   "popup_record_start": {
+      "message": "بدء التسجيل"
+   }
+}

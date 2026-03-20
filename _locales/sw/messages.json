@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "Nasa na pakua video za wavuti, mtiririko wa HLS na maudhui ya moja kwa moja."
+   },
+   "manifest_name": {
+      "message": "CatVid - Kipakuzi cha Video za HLS na Mtiririko"
+   },
+   "modal_record": {
+      "message": "Rekodi"
+   },
+   "modal_record_end": {
+      "message": "Mwisho"
+   },
+   "modal_record_start": {
+      "message": "Anza"
+   },
+   "popup_disable": {
+      "message": "Samahani, hatuwezi kupakua video kutoka ukurasa huu."
+   },
+   "popup_disable_detail": {
+      "message": "Jifunze Zaidi"
+   },
+   "popup_home": {
+      "message": "Nyumbani"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "Hakuna video iliyopatikana!"
+   },
+   "popup_inject_capture_off": {
+      "message": "Unasaji unaotegemea maudhui umewashwa kwa tovuti hii"
+   },
+   "popup_inject_capture_on": {
+      "message": "Washa unasaji unaotegemea maudhui kwa tovuti hii"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "Aina fulani za orodha za m3u8 zinaweza zisitambuliwe kiotomatiki! Kuwasha chaguo hili kunaruhusu utambuzi kutoka maudhui ya ukurasa (ikiwa yanapatikana). Kumbuka: Ikiwa chaguo hili halifanyi kazi, lizime ili kuepuka kutumia rasilimali nyingi za mfumo!"
+   },
+   "popup_item_block": {
+      "message": "Chuja rasilimali zote kutoka kikoa hiki"
+   },
+   "popup_item_block_error": {
+      "message": "Unaweza kuzuia vikoa 30 tu!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "Thibitisha"
+   },
+   "popup_item_block_modal_content": {
+      "message": "Je, una uhakika unataka kuzuia rasilimali zote kutoka kikoa hiki? Baada ya kuzuia, unaweza kudhibiti chaguo hili katika mipangilio."
+   },
+   "popup_item_block_modal_title": {
+      "message": "Zuia Kikoa"
+   },
+   "popup_item_block_success": {
+      "message": "Kikoa kimezuiwa kwa mafanikio!"
+   },
+   "popup_item_copy": {
+      "message": "Nakili Kiungo"
+   },
+   "popup_item_copy_error": {
+      "message": "Kunakili kumeshindwa!"
+   },
+   "popup_item_copy_success": {
+      "message": "Imenakiliwa kwa mafanikio!"
+   },
+   "popup_item_download": {
+      "message": "Pakua"
+   },
+   "popup_item_play": {
+      "message": "Cheza Onyesho la Awali"
+   },
+   "popup_no_resource": {
+      "message": "Hakuna rasilimali"
+   },
+   "popup_no_resource_bottom": {
+      "message": "Ikiwa media yako ya lengo haijaorodheshwa au imeshindwa kupakuwa, unaweza kujaribu suluhisho zifuatazo."
+   },
+   "popup_no_resource_lead": {
+      "message": "Video fulani zinaweza kuhitaji kuanza kuchezwa kabla ya kutambuliwa. Ikiwa video bado haijanaswa baada ya kucheza kuanza, jaribu kurekodi."
+   },
+   "popup_option": {
+      "message": "Mipangilio"
+   },
+   "popup_option_block": {
+      "message": "Zuia Kikoa"
+   },
+   "popup_option_block_empty": {
+      "message": "Hakuna vikoa vilivyozuiwa"
+   },
+   "popup_option_setup_success": {
+      "message": "Mipangilio imehifadhiwa kwa mafanikio!"
+   },
+   "popup_option_size": {
+      "message": "Kichujio cha Ukubwa"
+   },
+   "popup_option_size_max": {
+      "message": "Kikomo cha Juu"
+   },
+   "popup_option_size_min": {
+      "message": "Kikomo cha Chini"
+   },
+   "popup_option_size_tooltip": {
+      "message": "Rasilimali zenye ukubwa chini ya kikomo cha chini au juu ya kikomo cha juu hazitanaswa. Kipimo ni KB. Weka 0 kwa kukosa kikomo."
+   },
+   "popup_option_tip": {
+      "message": "Mipangilio ya Vidokezo"
+   },
+   "popup_option_tip_block": {
+      "message": "Onyesha kidokezo wakati wa kuzuia vikoa"
+   },
+   "popup_option_tooltip": {
+      "message": "Rasilimali kutoka vikoa vifuatavyo hazitanaswa"
+   },
+   "popup_play_tip": {
+      "message": "Video fulani zinaweza zisianaswe ikiwa hazijachezwa."
+   },
+   "popup_record": {
+      "message": "Rekodi"
+   },
+   "popup_record_mode": {
+      "message": "Hali ya Kurekodi"
+   },
+   "popup_record_mode_default": {
+      "message": "Weka kama Hali ya Kawaida"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "Wakati wa kurekodi video kwenye tovuti hii mara ijayo, hali iliyochaguliwa hapo juu itatumika kama kawaida."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "Tafadhali chagua hali ya kurekodi"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (Hali ya Kihifadhi)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "Inarekodi kihifadhi cha kichezaji. Faida yake ni kwamba unaweza kuharakisha mchakato wa kurekodi kwa kuharakisha kucheza na kuruka sehemu za kihifadhi. Hasara yake ni upatanifu mbaya zaidi, na inaweza isishughulikie vizuri mtiririko wa media wenye miundo maalum."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (Hali ya Kurekodi Skrini)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "Inarekodi skrini na sauti ya kichezaji. Ina upatanifu mzuri zaidi kuliko MSE, lakini hasara yake ni kwamba huwezi kuharakisha mchakato wa kurekodi kwa kuharakisha kucheza au kuruka sehemu za kihifadhi. Inapendekezwa kwa mtiririko wa moja kwa moja na video ambazo haziwezi kurekodiwa kwa kutumia MSE."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "Badilisha Hali"
+   },
+   "popup_record_no_media_tips": {
+      "message": "Hakuna video inayoweza kurekodiwa iliyotambuliwa. Ikiwa video ipo na inaweza kuchezwa, angalia ikiwa video imenyamazishwa na uiondoe unyamazi!"
+   },
+   "popup_record_start": {
+      "message": "Anza Kurekodi"
+   }
+}

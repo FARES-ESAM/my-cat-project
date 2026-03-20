@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "Užfiksuokite ir atsisiųskite internetinius vaizdo įrašus, HLS srautus ir tiesioginį turinį."
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS ir vaizdo atsisiuntimas"
+   },
+   "modal_record": {
+      "message": "Įrašyti"
+   },
+   "modal_record_end": {
+      "message": "Baigti"
+   },
+   "modal_record_start": {
+      "message": "Pradėti"
+   },
+   "popup_disable": {
+      "message": "Atsiprašome, negalime atsisiųsti vaizdo įrašo iš šio puslapio."
+   },
+   "popup_disable_detail": {
+      "message": "Sužinoti daugiau"
+   },
+   "popup_home": {
+      "message": "Pagrindinis"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "Nerasta jokių prieinamų vaizdo įrašų!"
+   },
+   "popup_inject_capture_off": {
+      "message": "Turinio pagrindu veikiantis fiksavimas įjungtas šiai svetainei"
+   },
+   "popup_inject_capture_on": {
+      "message": "Įjungti turinio pagrindu veikiantį fiksavimą šiai svetainei"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "Tam tikri specialūs m3u8 grojaraščių tipai gali būti neaptinkami automatiškai! Šios parinkties įjungimas leidžia aptikti iš puslapio turinio (jei prieinama). Pastaba: Jei ši parinktis neveikia, išjunkite ją, kad išvengtumėte didesnio sistemos išteklių suvartojimo!"
+   },
+   "popup_item_block": {
+      "message": "Filtruoti visus išteklius iš šio domeno"
+   },
+   "popup_item_block_error": {
+      "message": "Galite užblokuoti tik iki 30 domenų!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "Patvirtinti"
+   },
+   "popup_item_block_modal_content": {
+      "message": "Ar tikrai norite užblokuoti visus išteklius iš šio domeno? Po blokavimo galėsite valdyti šią parinktį nustatymuose."
+   },
+   "popup_item_block_modal_title": {
+      "message": "Blokuoti domeną"
+   },
+   "popup_item_block_success": {
+      "message": "Domenas sėkmingai užblokuotas!"
+   },
+   "popup_item_copy": {
+      "message": "Kopijuoti nuorodą"
+   },
+   "popup_item_copy_error": {
+      "message": "Kopijavimas nepavyko!"
+   },
+   "popup_item_copy_success": {
+      "message": "Sėkmingai nukopijuota!"
+   },
+   "popup_item_download": {
+      "message": "Atsisiųsti"
+   },
+   "popup_item_play": {
+      "message": "Peržiūros atkūrimas"
+   },
+   "popup_no_resource": {
+      "message": "Nėra išteklių"
+   },
+   "popup_no_resource_bottom": {
+      "message": "Jei jūsų tikslinė medija nėra išvardyta arba nepavyksta atsisiųsti, galite išbandyti šiuos sprendimus."
+   },
+   "popup_no_resource_lead": {
+      "message": "Kai kuriuos vaizdo įrašus gali reikėti pradėti atkurti, kad juos būtų galima aptikti. Jei vaizdo įrašas vis dar neužfiksuojamas pradėjus atkūrimą, pabandykite įrašyti."
+   },
+   "popup_option": {
+      "message": "Nustatymai"
+   },
+   "popup_option_block": {
+      "message": "Blokuoti domeną"
+   },
+   "popup_option_block_empty": {
+      "message": "Nėra užblokuotų domenų"
+   },
+   "popup_option_setup_success": {
+      "message": "Nustatymai sėkmingai išsaugoti!"
+   },
+   "popup_option_size": {
+      "message": "Dydžio filtras"
+   },
+   "popup_option_size_max": {
+      "message": "Viršutinė riba"
+   },
+   "popup_option_size_min": {
+      "message": "Apatinė riba"
+   },
+   "popup_option_size_tooltip": {
+      "message": "Ištekliai, kurių dydžiai yra mažesni už apatinę ribą arba didesni už viršutinę ribą, nebus užfiksuojami. Vienetas yra KB. Nustatykite 0, jei nenorite ribos."
+   },
+   "popup_option_tip": {
+      "message": "Patarimų nustatymai"
+   },
+   "popup_option_tip_block": {
+      "message": "Rodyti patarimą blokuojant domenus"
+   },
+   "popup_option_tooltip": {
+      "message": "Ištekliai iš šių domenų nebus užfiksuojami"
+   },
+   "popup_play_tip": {
+      "message": "Kai kurie vaizdo įrašai gali būti neužfiksuojami, jei nėra atkuriami."
+   },
+   "popup_record": {
+      "message": "Įrašyti"
+   },
+   "popup_record_mode": {
+      "message": "Įrašymo režimas"
+   },
+   "popup_record_mode_default": {
+      "message": "Nustatyti kaip numatytąjį režimą"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "Kitą kartą įrašinėjant vaizdo įrašus šioje svetainėje, aukščiau pasirinktas režimas bus naudojamas pagal nutylėjimą."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "Pasirinkite įrašymo režimą"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (buferio režimas)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "Įrašo grotuvo buferį. Jo privalumas tas, kad galite pagreitinti įrašymo procesą pagreitindami atkūrimą ir praleisdami buferio segmentus. Jo trūkumas - prastesnis suderinamumas ir gali netinkamai apdoroti medijos srautus su specialiomis struktūromis."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (ekrano įrašymo režimas)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "Įrašo grotuvo ekraną ir garsą. Turi geresnį suderinamumą nei MSE, bet jo trūkumas tas, kad negalite pagreitinti įrašymo proceso pagreitindami atkūrimą ar praleisdami buferio segmentus. Rekomenduojama tiesioginiam transliavimui ir vaizdo įrašams, kurių negalima įrašyti naudojant MSE."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "Perjungti režimą"
+   },
+   "popup_record_no_media_tips": {
+      "message": "Neaptiktas joks įrašomas vaizdo įrašas. Jei vaizdo įrašas egzistuoja ir gali būti atkuriamas, patikrinkite, ar vaizdo įrašas nėra nutildytas, ir įjunkite garsą!"
+   },
+   "popup_record_start": {
+      "message": "Pradėti įrašymą"
+   }
+}

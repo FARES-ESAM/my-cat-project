@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "擷取並下載網頁影片、HLS串流媒體和直播內容。"
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS串流影片下載器"
+   },
+   "modal_record": {
+      "message": "錄製"
+   },
+   "modal_record_end": {
+      "message": "結束"
+   },
+   "modal_record_start": {
+      "message": "開始"
+   },
+   "popup_disable": {
+      "message": "抱歉，我們無法從此頁面下載影片。"
+   },
+   "popup_disable_detail": {
+      "message": "了解更多"
+   },
+   "popup_home": {
+      "message": "首頁"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "未找到可用影片！"
+   },
+   "popup_inject_capture_off": {
+      "message": "已為此網站啟用基於內容的擷取"
+   },
+   "popup_inject_capture_on": {
+      "message": "為此網站啟用基於內容的擷取"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "某些特殊類型的m3u8播放清單可能無法自動偵測！啟用此選項可從頁面內容中偵測（如果可用）。注意：如果此選項不起作用，請關閉它以避免消耗更多系統資源！"
+   },
+   "popup_item_block": {
+      "message": "過濾此網域的所有資源"
+   },
+   "popup_item_block_error": {
+      "message": "最多只能封鎖30個網域！"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "確認"
+   },
+   "popup_item_block_modal_content": {
+      "message": "確定要封鎖此網域的所有資源嗎？封鎖後，您可以在設定中管理此選項。"
+   },
+   "popup_item_block_modal_title": {
+      "message": "封鎖網域"
+   },
+   "popup_item_block_success": {
+      "message": "網域封鎖成功！"
+   },
+   "popup_item_copy": {
+      "message": "複製連結"
+   },
+   "popup_item_copy_error": {
+      "message": "複製失敗！"
+   },
+   "popup_item_copy_success": {
+      "message": "複製成功！"
+   },
+   "popup_item_download": {
+      "message": "下載"
+   },
+   "popup_item_play": {
+      "message": "播放預覽"
+   },
+   "popup_no_resource": {
+      "message": "暫無資源"
+   },
+   "popup_no_resource_bottom": {
+      "message": "如果您的目標媒體未列出或下載失敗，可以嘗試以下解決方案。"
+   },
+   "popup_no_resource_lead": {
+      "message": "某些影片可能需要開始播放後才能被偵測到。如果影片開始播放後仍未被擷取，請嘗試以下方法。"
+   },
+   "popup_option": {
+      "message": "設定"
+   },
+   "popup_option_block": {
+      "message": "封鎖網域"
+   },
+   "popup_option_block_empty": {
+      "message": "暫無封鎖的網域"
+   },
+   "popup_option_setup_success": {
+      "message": "設定儲存成功！"
+   },
+   "popup_option_size": {
+      "message": "大小過濾"
+   },
+   "popup_option_size_max": {
+      "message": "上限"
+   },
+   "popup_option_size_min": {
+      "message": "下限"
+   },
+   "popup_option_size_tooltip": {
+      "message": "大小低於下限或高於上限的資源將不會被擷取。單位為KB。設定為0表示無限制。"
+   },
+   "popup_option_tip": {
+      "message": "提示設定"
+   },
+   "popup_option_tip_block": {
+      "message": "封鎖網域時顯示提示"
+   },
+   "popup_option_tooltip": {
+      "message": "來自以下網域的資源將不會被擷取"
+   },
+   "popup_play_tip": {
+      "message": "某些影片如果未播放可能無法被擷取。"
+   },
+   "popup_record": {
+      "message": "錄製"
+   },
+   "popup_record_mode": {
+      "message": "錄製模式"
+   },
+   "popup_record_mode_default": {
+      "message": "設為預設模式"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "下次在此網站錄製影片時，將預設使用上面選擇的模式。"
+   },
+   "popup_record_mode_error_tips": {
+      "message": "請選擇錄製模式"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE（緩衝模式）"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "錄製播放器的緩衝區。優點是可以透過加速播放和跳過緩衝片段來加快錄製過程。缺點是相容性較差，可能無法正確處理具有特殊結構的媒體串流。"
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR（螢幕錄製模式）"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "錄製播放器的螢幕和聲音。相容性比MSE更好，但缺點是無法透過加速播放或跳過緩衝片段來加快錄製過程。推薦用於直播和無法使用MSE錄製的影片。"
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "切換模式"
+   },
+   "popup_record_no_media_tips": {
+      "message": "未偵測到可錄製的影片。如果影片存在且可播放，請檢查影片是否靜音並取消靜音！"
+   },
+   "popup_record_start": {
+      "message": "開始錄製"
+   }
+}

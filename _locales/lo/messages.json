@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "ຈັບ ແລະ ດາວໂຫລດວິດີໂອເວັບ, ສະຕຣີມ HLS ແລະເນື້ອຫາສົດ."
+   },
+   "manifest_name": {
+      "message": "CatVid - ຕົວດາວໂຫລດວິດີໂອ HLS ແລະສະຕຣີມມິງ"
+   },
+   "modal_record": {
+      "message": "ບັນທຶກ"
+   },
+   "modal_record_end": {
+      "message": "ສິ້ນສຸດ"
+   },
+   "modal_record_start": {
+      "message": "ເລີ່ມຕົ້ນ"
+   },
+   "popup_disable": {
+      "message": "ຂໍອະໄພ, ພວກເຮົາບໍ່ສາມາດດາວໂຫລດວິດີໂອຈາກໜ້ານີ້ໄດ້."
+   },
+   "popup_disable_detail": {
+      "message": "ຮຽນຮູ້ເພີ່ມເຕີມ"
+   },
+   "popup_home": {
+      "message": "ບ້ານ"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "ບໍ່ພົບວິດີໂອທີ່ມີຢູ່!"
+   },
+   "popup_inject_capture_off": {
+      "message": "ການຈັບທີ່ອີງໃສ່ເນື້ອຫາຖືກເປີດໃຊ້ສໍາລັບເວັບໄຊທ໌ນີ້"
+   },
+   "popup_inject_capture_on": {
+      "message": "ເປີດໃຊ້ການຈັບທີ່ອີງໃສ່ເນື້ອຫາສໍາລັບເວັບໄຊທ໌ນີ້"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "ບາງປະເພດຂອງລາຍການຫຼິ້ນ m3u8 ພິເສດອາດຈະບໍ່ຖືກຮັບຮູ້ໂດຍອັດຕະໂນມັດ! ການເປີດໃຊ້ຕົວເລືອກນີ້ອະນຸຍາດໃຫ້ຮັບຮູ້ຈາກເນື້ອຫາຂອງໜ້າ (ຖ້າມີ). ໝາຍເຫດ: ຖ້າຕົວເລືອກນີ້ບໍ່ເຮັດວຽກ, ໃຫ້ປິດມັນເພື່ອຫຼີກເວັ້ນການໃຊ້ຊັບພະຍາກອນລະບົບເພີ່ມເຕີມ!"
+   },
+   "popup_item_block": {
+      "message": "ກັ່ນຕອງຊັບພະຍາກອນທັງໝົດຈາກໂດເມນນີ້"
+   },
+   "popup_item_block_error": {
+      "message": "ທ່ານສາມາດບລັອກໄດ້ພຽງແຕ່ 30 ໂດເມນເທົ່ານັ້ນ!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "ຢືນຢັນ"
+   },
+   "popup_item_block_modal_content": {
+      "message": "ທ່ານແນ່ໃຈບໍ່ວ່າຕ້ອງການບລັອກຊັບພະຍາກອນທັງໝົດຈາກໂດເມນນີ້? ຫຼັງຈາກບລັອກແລ້ວ, ທ່ານສາມາດຈັດການຕົວເລືອກນີ້ໃນການຕັ້ງຄ່າ."
+   },
+   "popup_item_block_modal_title": {
+      "message": "ບລັອກໂດເມນ"
+   },
+   "popup_item_block_success": {
+      "message": "ໂດເມນຖືກບລັອກສໍາເລັດແລ້ວ!"
+   },
+   "popup_item_copy": {
+      "message": "ສໍາເນົາລິ້ງ"
+   },
+   "popup_item_copy_error": {
+      "message": "ການສໍາເນົາລົ້ມເຫລວ!"
+   },
+   "popup_item_copy_success": {
+      "message": "ສໍາເນົາສໍາເລັດແລ້ວ!"
+   },
+   "popup_item_download": {
+      "message": "ດາວໂຫລດ"
+   },
+   "popup_item_play": {
+      "message": "ຫຼິ້ນຕົວຢ່າງ"
+   },
+   "popup_no_resource": {
+      "message": "ບໍ່ມີຊັບພະຍາກອນ"
+   },
+   "popup_no_resource_bottom": {
+      "message": "ຖ້າສື່ເປົ້າໝາຍຂອງທ່ານບໍ່ຢູ່ໃນລາຍການ ຫຼື ທ່ານບໍ່ສາມາດດາວໂຫລດມັນໄດ້, ທ່ານສາມາດລອງວິທີແກ້ໄຂຕໍ່ໄປນີ້."
+   },
+   "popup_no_resource_lead": {
+      "message": "ວິດີໂອບາງອັນອາດຈະຕ້ອງການເລີ່ມຫຼິ້ນກ່ອນທີ່ຈະສາມາດຮັບຮູ້ໄດ້. ຖ້າວິດີໂອຍັງບໍ່ຖືກຈັບຫຼັງຈາກເລີ່ມຫຼິ້ນ, ລອງບັນທຶກ."
+   },
+   "popup_option": {
+      "message": "ການຕັ້ງຄ່າ"
+   },
+   "popup_option_block": {
+      "message": "ບລັອກໂດເມນ"
+   },
+   "popup_option_block_empty": {
+      "message": "ບໍ່ມີໂດເມນທີ່ຖືກບລັອກ"
+   },
+   "popup_option_setup_success": {
+      "message": "ການຕັ້ງຄ່າຖືກບັນທຶກສໍາເລັດແລ້ວ!"
+   },
+   "popup_option_size": {
+      "message": "ຕົວກັ່ນຕອງຂະໜາດ"
+   },
+   "popup_option_size_max": {
+      "message": "ຂີດຈໍາກັດເທິງ"
+   },
+   "popup_option_size_min": {
+      "message": "ຂີດຈໍາກັດລຸ່ມ"
+   },
+   "popup_option_size_tooltip": {
+      "message": "ຊັບພະຍາກອນທີ່ມີຂະໜາດຕ່ໍາກວ່າຂີດຈໍາກັດລຸ່ມ ຫຼື ສູງກວ່າຂີດຈໍາກັດເທິງຈະບໍ່ຖືກຈັບ. ຫົວໜ່ວຍແມ່ນ KB. ຕັ້ງ 0 ສໍາລັບບໍ່ມີຂີດຈໍາກັດ."
+   },
+   "popup_option_tip": {
+      "message": "ການຕັ້ງຄ່າຄໍາແນະນໍາ"
+   },
+   "popup_option_tip_block": {
+      "message": "ສະແດງຄໍາແນະນໍາເມື່ອບລັອກໂດເມນ"
+   },
+   "popup_option_tooltip": {
+      "message": "ຊັບພະຍາກອນຈາກໂດເມນຕໍ່ໄປນີ້ຈະບໍ່ຖືກຈັບ"
+   },
+   "popup_play_tip": {
+      "message": "ວິດີໂອບາງອັນອາດຈະບໍ່ຖືກຈັບຖ້າພວກມັນບໍ່ຫຼິ້ນ."
+   },
+   "popup_record": {
+      "message": "ບັນທຶກ"
+   },
+   "popup_record_mode": {
+      "message": "ໂໝດບັນທຶກ"
+   },
+   "popup_record_mode_default": {
+      "message": "ຕັ້ງເປັນໂໝດເລີ່ມຕົ້ນ"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "ຄັ້ງຕໍ່ໄປທີ່ທ່ານບັນທຶກວິດີໂອໃນເວັບໄຊທ໌ນີ້, ໂໝດທີ່ເລືອກໄວ້ທີ່ນີ້ຈະຖືກໃຊ້ເປັນເລີ່ມຕົ້ນ."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "ກະລຸນາເລືອກໂໝດບັນທຶກ"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (ໂໝດ Buffer)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "ບັນທຶກ buffer ຂອງຕົວຫຼິ້ນ. ຂໍ້ດີຂອງມັນແມ່ນສາມາດເລັ່ງຂະບວນການບັນທຶກໂດຍການເລັ່ງການຫຼິ້ນ ແລະ ຂ້າມສ່ວນ buffer. ຂໍ້ເສຍແມ່ນຄວາມເຂົ້າກັນໄດ້ທີ່ອ່ອນແອກວ່າ ແລະ ອາດຈະບໍ່ສາມາດຈັດການສະຕຣີມສື່ທີ່ມີໂຄງສ້າງພິເສດໄດ້ດີ."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (ໂໝດບັນທຶກໜ້າຈໍ)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "ບັນທຶກໜ້າຈໍ ແລະ ສຽງຂອງຕົວຫຼິ້ນ. ມີຄວາມເຂົ້າກັນໄດ້ດີກວ່າ MSE, ແຕ່ຂໍ້ເສຍແມ່ນບໍ່ສາມາດເລັ່ງຂະບວນການບັນທຶກໂດຍການເລັ່ງການຫຼິ້ນ ຫຼື ຂ້າມສ່ວນ buffer. ແນະນໍາສໍາລັບສະຕຣີມສົດ ແລະ ວິດີໂອທີ່ບໍ່ສາມາດບັນທຶກໄດ້ໂດຍໃຊ້ MSE."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "ສະຫຼັບໂໝດ"
+   },
+   "popup_record_no_media_tips": {
+      "message": "ບໍ່ພົບວິດີໂອທີ່ສາມາດບັນທຶກໄດ້. ຖ້າວິດີໂອມີຢູ່ ແລະ ສາມາດຫຼິ້ນໄດ້, ກວດສອບວ່າວິດີໂອຖືກປິດສຽງ ແລະ ເປີດສຽງ!"
+   },
+   "popup_record_start": {
+      "message": "ເລີ່ມບັນທຶກ"
+   }
+}

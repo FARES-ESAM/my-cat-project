@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "Zajemite in prenesite spletne videoposnetke, HLS tokove in vsebino v živo."
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS in pretočni video prenašalec"
+   },
+   "modal_record": {
+      "message": "Posnemi"
+   },
+   "modal_record_end": {
+      "message": "Konec"
+   },
+   "modal_record_start": {
+      "message": "Začni"
+   },
+   "popup_disable": {
+      "message": "Oprostite, ne moremo prenesti videoposnetka s te strani."
+   },
+   "popup_disable_detail": {
+      "message": "Izvedite več"
+   },
+   "popup_home": {
+      "message": "Domov"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "Ni najden noben razpoložljiv videoposnetek!"
+   },
+   "popup_inject_capture_off": {
+      "message": "Zajem na osnovi vsebine je omogočen za to spletno mesto"
+   },
+   "popup_inject_capture_on": {
+      "message": "Omogoči zajem na osnovi vsebine za to spletno mesto"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "Določene posebne vrste seznamov predvajanja m3u8 morda ne bodo samodejno zaznane! Omogočitev te možnosti omogoča zaznavanje iz vsebine strani (če je na voljo). Opomba: Če ta možnost ne deluje, jo izklopite, da se izognete večji porabi sistemskih virov!"
+   },
+   "popup_item_block": {
+      "message": "Filtriraj vse vire iz te domene"
+   },
+   "popup_item_block_error": {
+      "message": "Blokirate lahko največ 30 domen!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "Potrdi"
+   },
+   "popup_item_block_modal_content": {
+      "message": "Ali ste prepričani, da želite blokirati vse vire iz te domene? Po blokiranju lahko to možnost upravljate v nastavitvah."
+   },
+   "popup_item_block_modal_title": {
+      "message": "Blokiraj domeno"
+   },
+   "popup_item_block_success": {
+      "message": "Domena je bila uspešno blokirana!"
+   },
+   "popup_item_copy": {
+      "message": "Kopiraj povezavo"
+   },
+   "popup_item_copy_error": {
+      "message": "Kopiranje ni uspelo!"
+   },
+   "popup_item_copy_success": {
+      "message": "Uspešno kopirano!"
+   },
+   "popup_item_download": {
+      "message": "Prenesi"
+   },
+   "popup_item_play": {
+      "message": "Predvajaj predogled"
+   },
+   "popup_no_resource": {
+      "message": "Ni virov"
+   },
+   "popup_no_resource_bottom": {
+      "message": "Če vaša ciljna medijska datoteka ni navedena ali se prenos ne izvede, lahko poskusite naslednje rešitve."
+   },
+   "popup_no_resource_lead": {
+      "message": "Nekatere videoposnetke bo morda treba začeti predvajati, preden jih bo mogoče zaznati. Če videoposnetek še vedno ni zajet po začetku predvajanja, poskusite posneti."
+   },
+   "popup_option": {
+      "message": "Nastavitve"
+   },
+   "popup_option_block": {
+      "message": "Blokiraj domeno"
+   },
+   "popup_option_block_empty": {
+      "message": "Ni blokiranih domen"
+   },
+   "popup_option_setup_success": {
+      "message": "Nastavitve so bile uspešno shranjene!"
+   },
+   "popup_option_size": {
+      "message": "Filter velikosti"
+   },
+   "popup_option_size_max": {
+      "message": "Zgornja meja"
+   },
+   "popup_option_size_min": {
+      "message": "Spodnja meja"
+   },
+   "popup_option_size_tooltip": {
+      "message": "Viri z velikostmi pod spodnjo mejo ali nad zgornjo mejo ne bodo zajeti. Enota je KB. Nastavite na 0 za brez omejitve."
+   },
+   "popup_option_tip": {
+      "message": "Nastavitve nasvetov"
+   },
+   "popup_option_tip_block": {
+      "message": "Prikaži nasvet pri blokiranju domen"
+   },
+   "popup_option_tooltip": {
+      "message": "Viri iz naslednjih domen ne bodo zajeti"
+   },
+   "popup_play_tip": {
+      "message": "Nekateri videoposnetki morda ne bodo zajeti, če se ne predvajajo."
+   },
+   "popup_record": {
+      "message": "Posnemi"
+   },
+   "popup_record_mode": {
+      "message": "Način snemanja"
+   },
+   "popup_record_mode_default": {
+      "message": "Nastavi kot privzeti način"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "Naslednjič, ko boste snemali videoposnetke na tej spletni strani, bo privzeto uporabljen zgoraj izbrani način."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "Prosimo, izberite način snemanja"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (način medpomnilnika)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "Posname medpomnilnik predvajalnika. Njegova prednost je, da lahko pospešite proces snemanja s pospešitvijo predvajanja in preskakanjem segmentov medpomnilnika. Njegova slabost je slabša združljivost in morda ne bo pravilno obravnaval medijskih tokov s posebnimi strukturami."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (način snemanja zaslona)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "Posname zaslon in zvok predvajalnika. Ima boljšo združljivost kot MSE, vendar je njegova slabost, da ne morete pospešiti procesa snemanja s pospešitvijo predvajanja ali preskakanjem segmentov medpomnilnika. Priporočeno za pretoke v živo in videoposnetke, ki jih ni mogoče posneti z MSE."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "Preklopi način"
+   },
+   "popup_record_no_media_tips": {
+      "message": "Ni zaznan noben videoposnetek, ki bi ga bilo mogoče posneti. Če videoposnetek obstaja in ga je mogoče predvajati, preverite, ali je videoposnetek utišan, in vklopite zvok!"
+   },
+   "popup_record_start": {
+      "message": "Začni snemanje"
+   }
+}

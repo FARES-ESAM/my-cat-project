@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "ضبط و دانلود ویدیوهای وب، جریان‌های HLS و محتوای زنده."
+   },
+   "manifest_name": {
+      "message": "CatVid - دانلودر ویدیو HLS و استریمینگ"
+   },
+   "modal_record": {
+      "message": "ضبط"
+   },
+   "modal_record_end": {
+      "message": "پایان"
+   },
+   "modal_record_start": {
+      "message": "شروع"
+   },
+   "popup_disable": {
+      "message": "متأسفیم، نمی‌توانیم ویدیو را از این صفحه دانلود کنیم."
+   },
+   "popup_disable_detail": {
+      "message": "بیشتر بدانید"
+   },
+   "popup_home": {
+      "message": "خانه"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "هیچ ویدیو در دسترسی یافت نشد!"
+   },
+   "popup_inject_capture_off": {
+      "message": "ضبط مبتنی بر محتوا برای این سایت فعال است"
+   },
+   "popup_inject_capture_on": {
+      "message": "فعال‌سازی ضبط مبتنی بر محتوا برای این سایت"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "انواع خاصی از فهرست‌های m3u8 ممکن است به طور خودکار شناسایی نشوند! فعال کردن این گزینه امکان تشخیص از محتوای صفحه را فراهم می‌کند (در صورت وجود). توجه: اگر این گزینه کار نمی‌کند، آن را خاموش کنید تا از مصرف بیشتر منابع سیستم جلوگیری شود!"
+   },
+   "popup_item_block": {
+      "message": "فیلتر کردن تمام منابع از این دامنه"
+   },
+   "popup_item_block_error": {
+      "message": "شما فقط می‌توانید تا ۳۰ دامنه را مسدود کنید!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "تأیید"
+   },
+   "popup_item_block_modal_content": {
+      "message": "آیا مطمئن هستید که می‌خواهید تمام منابع این دامنه را مسدود کنید؟ پس از مسدود کردن، می‌توانید این گزینه را در تنظیمات مدیریت کنید."
+   },
+   "popup_item_block_modal_title": {
+      "message": "مسدود کردن دامنه"
+   },
+   "popup_item_block_success": {
+      "message": "دامنه با موفقیت مسدود شد!"
+   },
+   "popup_item_copy": {
+      "message": "کپی لینک"
+   },
+   "popup_item_copy_error": {
+      "message": "کپی ناموفق بود!"
+   },
+   "popup_item_copy_success": {
+      "message": "با موفقیت کپی شد!"
+   },
+   "popup_item_download": {
+      "message": "دانلود"
+   },
+   "popup_item_play": {
+      "message": "پیش‌نمایش پخش"
+   },
+   "popup_no_resource": {
+      "message": "منبعی وجود ندارد"
+   },
+   "popup_no_resource_bottom": {
+      "message": "اگر رسانه هدف شما فهرست نشده یا دانلود آن ناموفق است، می‌توانید راه‌حل‌های زیر را امتحان کنید."
+   },
+   "popup_no_resource_lead": {
+      "message": "برخی ویدیوها ممکن است نیاز به شروع پخش داشته باشند تا قابل تشخیص باشند. اگر ویدیو پس از شروع پخش هنوز ضبط نشد، ضبط را امتحان کنید."
+   },
+   "popup_option": {
+      "message": "تنظیمات"
+   },
+   "popup_option_block": {
+      "message": "مسدود کردن دامنه"
+   },
+   "popup_option_block_empty": {
+      "message": "هیچ دامنه مسدود شده‌ای وجود ندارد"
+   },
+   "popup_option_setup_success": {
+      "message": "تنظیمات با موفقیت ذخیره شد!"
+   },
+   "popup_option_size": {
+      "message": "فیلتر اندازه"
+   },
+   "popup_option_size_max": {
+      "message": "حد بالا"
+   },
+   "popup_option_size_min": {
+      "message": "حد پایین"
+   },
+   "popup_option_size_tooltip": {
+      "message": "منابع با اندازه‌های کمتر از حد پایین یا بیشتر از حد بالا ضبط نخواهند شد. واحد کیلوبایت است. برای عدم محدودیت روی ۰ تنظیم کنید."
+   },
+   "popup_option_tip": {
+      "message": "تنظیمات راهنما"
+   },
+   "popup_option_tip_block": {
+      "message": "نمایش راهنما هنگام مسدود کردن دامنه‌ها"
+   },
+   "popup_option_tooltip": {
+      "message": "منابع از دامنه‌های زیر ضبط نخواهند شد"
+   },
+   "popup_play_tip": {
+      "message": "برخی ویدیوها ممکن است در صورت عدم پخش ضبط نشوند."
+   },
+   "popup_record": {
+      "message": "ضبط"
+   },
+   "popup_record_mode": {
+      "message": "حالت ضبط"
+   },
+   "popup_record_mode_default": {
+      "message": "تنظیم به عنوان حالت پیش‌فرض"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "دفعه بعد که ویدیو در این وب‌سایت ضبط می‌کنید، حالت انتخاب شده در بالا به طور پیش‌فرض استفاده خواهد شد."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "لطفاً یک حالت ضبط انتخاب کنید"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (حالت بافر)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "بافر پخش‌کننده را ضبط می‌کند. مزیت آن این است که می‌توانید فرآیند ضبط را با تسریع پخش و رد کردن بخش‌های بافر تسریع کنید. نقطه ضعف آن سازگاری ضعیف‌تر است و ممکن است جریان‌های رسانه با ساختارهای خاص را به درستی مدیریت نکند."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (حالت ضبط صفحه)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "صفحه و صدای پخش‌کننده را ضبط می‌کند. سازگاری بهتری نسبت به MSE دارد، اما نقطه ضعف آن این است که نمی‌توانید فرآیند ضبط را با تسریع پخش یا رد کردن بخش‌های بافر تسریع کنید. برای پخش زنده و ویدیوهایی که نمی‌توان با MSE ضبط کرد توصیه می‌شود."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "تغییر حالت"
+   },
+   "popup_record_no_media_tips": {
+      "message": "هیچ ویدیو قابل ضبطی تشخیص داده نشد. اگر ویدیو وجود دارد و قابل پخش است، بررسی کنید که ویدیو بی‌صدا نباشد و صدا را روشن کنید!"
+   },
+   "popup_record_start": {
+      "message": "شروع ضبط"
+   }
+}

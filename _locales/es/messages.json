@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "Captura y descarga videos web, transmisiones HLS y contenido en vivo."
+   },
+   "manifest_name": {
+      "message": "CatVid - Descargador de videos HLS y streaming"
+   },
+   "modal_record": {
+      "message": "Grabar"
+   },
+   "modal_record_end": {
+      "message": "Finalizar"
+   },
+   "modal_record_start": {
+      "message": "Iniciar"
+   },
+   "popup_disable": {
+      "message": "Lo sentimos, no podemos descargar el video de esta página."
+   },
+   "popup_disable_detail": {
+      "message": "Más información"
+   },
+   "popup_home": {
+      "message": "Inicio"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "¡No se encontró ningún video disponible!"
+   },
+   "popup_inject_capture_off": {
+      "message": "La captura basada en contenido está habilitada para este sitio"
+   },
+   "popup_inject_capture_on": {
+      "message": "Habilitar captura basada en contenido para este sitio"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "¡Algunos tipos especiales de listas m3u8 pueden no ser detectados automáticamente! Activar esta opción permite detectarlos desde el contenido de la página (si están disponibles). Nota: ¡Si esta opción no funciona, desactívela para evitar consumir más recursos del sistema!"
+   },
+   "popup_item_block": {
+      "message": "Filtrar todos los recursos de este dominio"
+   },
+   "popup_item_block_error": {
+      "message": "¡Solo puedes bloquear hasta 30 dominios!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "Confirmar"
+   },
+   "popup_item_block_modal_content": {
+      "message": "¿Estás seguro de que quieres bloquear todos los recursos de este dominio? Después de bloquearlo, puedes administrar esta opción en la configuración."
+   },
+   "popup_item_block_modal_title": {
+      "message": "Bloquear dominio"
+   },
+   "popup_item_block_success": {
+      "message": "¡Dominio bloqueado exitosamente!"
+   },
+   "popup_item_copy": {
+      "message": "Copiar enlace"
+   },
+   "popup_item_copy_error": {
+      "message": "¡Error al copiar!"
+   },
+   "popup_item_copy_success": {
+      "message": "¡Copiado exitosamente!"
+   },
+   "popup_item_download": {
+      "message": "Descargar"
+   },
+   "popup_item_play": {
+      "message": "Reproducir vista previa"
+   },
+   "popup_no_resource": {
+      "message": "Sin recursos"
+   },
+   "popup_no_resource_bottom": {
+      "message": "Si tu medio objetivo no está en la lista o falla la descarga, puedes probar las siguientes soluciones."
+   },
+   "popup_no_resource_lead": {
+      "message": "Algunos videos pueden necesitar comenzar a reproducirse antes de poder ser detectados. Si el video aún no se captura después de comenzar la reproducción, prueba los siguientes métodos."
+   },
+   "popup_option": {
+      "message": "Configuración"
+   },
+   "popup_option_block": {
+      "message": "Bloquear dominio"
+   },
+   "popup_option_block_empty": {
+      "message": "Sin dominios bloqueados"
+   },
+   "popup_option_setup_success": {
+      "message": "¡Configuración guardada exitosamente!"
+   },
+   "popup_option_size": {
+      "message": "Filtro de tamaño"
+   },
+   "popup_option_size_max": {
+      "message": "Límite superior"
+   },
+   "popup_option_size_min": {
+      "message": "Límite inferior"
+   },
+   "popup_option_size_tooltip": {
+      "message": "Los recursos con tamaños por debajo del límite inferior o por encima del límite superior no serán capturados. La unidad es KB. Establece en 0 para sin límite."
+   },
+   "popup_option_tip": {
+      "message": "Configuración de consejos"
+   },
+   "popup_option_tip_block": {
+      "message": "Mostrar consejo al bloquear dominios"
+   },
+   "popup_option_tooltip": {
+      "message": "Los recursos de los siguientes dominios no serán capturados"
+   },
+   "popup_play_tip": {
+      "message": "Algunos videos pueden no ser capturados si no se reproducen."
+   },
+   "popup_record": {
+      "message": "Grabar"
+   },
+   "popup_record_mode": {
+      "message": "Modo de grabación"
+   },
+   "popup_record_mode_default": {
+      "message": "Establecer como modo predeterminado"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "La próxima vez que grabes videos en este sitio web, se usará el modo seleccionado arriba de forma predeterminada."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "Por favor selecciona un modo de grabación"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (Modo búfer)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "Graba el búfer del reproductor. Su ventaja es que puedes acelerar el proceso de grabación acelerando la reproducción y saltando segmentos de búfer. Su desventaja es menor compatibilidad, y puede no manejar correctamente flujos de medios con estructuras especiales."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (Modo de grabación de pantalla)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "Graba la pantalla y el sonido del reproductor. Tiene mejor compatibilidad que MSE, pero su desventaja es que no puedes acelerar el proceso de grabación acelerando la reproducción o saltando segmentos de búfer. Se recomienda para transmisiones en vivo y videos que no se pueden grabar con MSE."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "Cambiar modo"
+   },
+   "popup_record_no_media_tips": {
+      "message": "No se detectó ningún video grabable. Si el video existe y es reproducible, ¡verifica si el video está silenciado y activa el sonido!"
+   },
+   "popup_record_start": {
+      "message": "Iniciar grabación"
+   }
+}

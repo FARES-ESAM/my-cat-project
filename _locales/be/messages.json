@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "Захопліваць і спампоўваць вэб-відэа, HLS-патокі і жывы кантэнт."
+   },
+   "manifest_name": {
+      "message": "CatVid - Спампоўшчык HLS і стрымінгавых відэа"
+   },
+   "modal_record": {
+      "message": "Запісваць"
+   },
+   "modal_record_end": {
+      "message": "Канец"
+   },
+   "modal_record_start": {
+      "message": "Пачаць"
+   },
+   "popup_disable": {
+      "message": "Прабачце, мы не можам спампаваць відэа з гэтай старонкі."
+   },
+   "popup_disable_detail": {
+      "message": "Даведацца больш"
+   },
+   "popup_home": {
+      "message": "Дом"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "Не знойдзена даступнага відэа!"
+   },
+   "popup_inject_capture_off": {
+      "message": "Захоп на аснове змесціва ўключаны для гэтага сайта"
+   },
+   "popup_inject_capture_on": {
+      "message": "Уключыць захоп на аснове змесціва для гэтага сайта"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "Некаторыя спецыяльныя тыпы плэйлістаў m3u8 могуць не распазнавацца аўтаматычна! Уключэнне гэтай опцыі дазваляе распазнаванне са змесціва старонкі (калі даступна). Заўвага: Калі гэтая опцыя не працуе, адключыце яе, каб пазбегнуць выкарыстання дадатковых сістэмных рэсурсаў!"
+   },
+   "popup_item_block": {
+      "message": "Фільтраваць усе рэсурсы з гэтага дамена"
+   },
+   "popup_item_block_error": {
+      "message": "Вы можаце заблакаваць толькі да 30 даменаў!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "Пацвердзіць"
+   },
+   "popup_item_block_modal_content": {
+      "message": "Вы ўпэўнены, што хочаце заблакаваць усе рэсурсы з гэтага дамена? Пасля блакавання вы зможаце кіраваць гэтай опцыяй у наладах."
+   },
+   "popup_item_block_modal_title": {
+      "message": "Заблакаваць дамен"
+   },
+   "popup_item_block_success": {
+      "message": "Дамен паспяхова заблакаваны!"
+   },
+   "popup_item_copy": {
+      "message": "Скапіраваць спасылку"
+   },
+   "popup_item_copy_error": {
+      "message": "Капіраванне не ўдалося!"
+   },
+   "popup_item_copy_success": {
+      "message": "Паспяхова скапіравана!"
+   },
+   "popup_item_download": {
+      "message": "Спампаваць"
+   },
+   "popup_item_play": {
+      "message": "Прайграць папярэдні прагляд"
+   },
+   "popup_no_resource": {
+      "message": "Няма рэсурсаў"
+   },
+   "popup_no_resource_bottom": {
+      "message": "Калі вашая мэтавая медыя не ў спісе або вы не можаце яе спампаваць, вы можаце паспрабаваць наступныя рашэнні."
+   },
+   "popup_no_resource_lead": {
+      "message": "Некаторыя відэа могуць патрабаваць пачатку прайгравання перад тым, як яны могуць быць распазнаны. Калі відэа яшчэ не захоплена пасля пачатку прайгравання, паспрабуйце запіс."
+   },
+   "popup_option": {
+      "message": "Налады"
+   },
+   "popup_option_block": {
+      "message": "Заблакаваць дамен"
+   },
+   "popup_option_block_empty": {
+      "message": "Няма заблакаваных даменаў"
+   },
+   "popup_option_setup_success": {
+      "message": "Налады паспяхова захаваны!"
+   },
+   "popup_option_size": {
+      "message": "Фільтр памеру"
+   },
+   "popup_option_size_max": {
+      "message": "Верхняя мяжа"
+   },
+   "popup_option_size_min": {
+      "message": "Ніжняя мяжа"
+   },
+   "popup_option_size_tooltip": {
+      "message": "Рэсурсы з памерамі ніжэй ніжняй мяжы або вышэй верхняй мяжы не будуць захоплены. Адзінка - KB. Устаноўце 0 для адсутнасці абмежавання."
+   },
+   "popup_option_tip": {
+      "message": "Налады парад"
+   },
+   "popup_option_tip_block": {
+      "message": "Паказваць параду пры блакаванні даменаў"
+   },
+   "popup_option_tooltip": {
+      "message": "Рэсурсы з наступных даменаў не будуць захоплены"
+   },
+   "popup_play_tip": {
+      "message": "Некаторыя відэа могуць не захопліваца, калі яны не прайграюцца."
+   },
+   "popup_record": {
+      "message": "Запісваць"
+   },
+   "popup_record_mode": {
+      "message": "Рэжым запісу"
+   },
+   "popup_record_mode_default": {
+      "message": "Устанавіць як стандартны рэжым"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "Наступны раз, калі вы будзеце запісваць відэа на гэтым вэб-сайце, рэжым, выбраны тут, будзе выкарыстоўвацца як стандартны."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "Калі ласка, выберыце рэжым запісу"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (Рэжым буфера)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "Запісвае буфер плэера. Перавага ў тым, што можа паскорыць працэс запісу шляхам паскарэння прайгравання і прапуску сегментаў буфера. Недахоп - горшая сумяшчальнасць і можа дрэнна кіраваць медыя-патокамі са спецыяльнымі структурамі."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (Рэжым запісу экрана)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "Запісвае экран і гук плэера. Мае лепшую сумяшчальнасць, чым MSE, але недахоп у тым, што не можа паскорыць працэс запісу шляхам паскарэння прайгравання або прапуску сегментаў буфера. Рэкамендуецца для жывых патокаў і відэа, якія нельга запісаць з выкарыстаннем MSE."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "Змяніць рэжым"
+   },
+   "popup_record_no_media_tips": {
+      "message": "Не знойдзена відэа для запісу. Калі відэа існуе і можа прайгравацца, праверце, ці не адключаны гук у відэа, і ўключыце гук!"
+   },
+   "popup_record_start": {
+      "message": "Пачаць запіс"
+   }
+}

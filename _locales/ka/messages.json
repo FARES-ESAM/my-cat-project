@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "ვებ ვიდეოების, HLS ნაკადების და ცოცხალი კონტენტის ჩაწერა და ჩამოტვირთვა."
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS და ვიდეო ჩამოტვირთვა"
+   },
+   "modal_record": {
+      "message": "ჩაწერა"
+   },
+   "modal_record_end": {
+      "message": "დასრულება"
+   },
+   "modal_record_start": {
+      "message": "დაწყება"
+   },
+   "popup_disable": {
+      "message": "ვწუხვართ, ამ გვერდიდან ვიდეოს ჩამოტვირთვა შეუძლებელია."
+   },
+   "popup_disable_detail": {
+      "message": "მეტის გაგება"
+   },
+   "popup_home": {
+      "message": "მთავარი"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "ხელმისაწვდომი ვიდეო ვერ მოიძებნა!"
+   },
+   "popup_inject_capture_off": {
+      "message": "კონტენტზე დაფუძნებული ჩაწერა ამ საიტისთვის ჩართულია"
+   },
+   "popup_inject_capture_on": {
+      "message": "ამ საიტისთვის კონტენტზე დაფუძნებული ჩაწერის ჩართვა"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "ზოგიერთი სპეციალური m3u8 პლეილისტის ტიპი შეიძლება ავტომატურად არ იქნას ამოცნობილი! ამ ოფციის ჩართვა საშუალებას იძლევა ამოცნობა გვერდის კონტენტიდან (თუ ხელმისაწვდომია). შენიშვნა: თუ ეს ოფცია არ მუშაობს, გამორთეთ იგი სისტემის დამატებითი რესურსების გამოყენების თავიდან ასაცილებლად!"
+   },
+   "popup_item_block": {
+      "message": "ამ დომენიდან ყველა რესურსის ფილტრაცია"
+   },
+   "popup_item_block_error": {
+      "message": "შეგიძლიათ დაბლოკოთ მხოლოდ 30 დომენამდე!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "დადასტურება"
+   },
+   "popup_item_block_modal_content": {
+      "message": "დარწმუნებული ხართ, რომ გსურთ ამ დომენიდან ყველა რესურსის დაბლოკვა? დაბლოკვის შემდეგ, შეძლებთ ამ ოფციის მართვას პარამეტრებში."
+   },
+   "popup_item_block_modal_title": {
+      "message": "დომენის დაბლოკვა"
+   },
+   "popup_item_block_success": {
+      "message": "დომენი წარმატებით დაიბლოკა!"
+   },
+   "popup_item_copy": {
+      "message": "ბმულის კოპირება"
+   },
+   "popup_item_copy_error": {
+      "message": "კოპირება ვერ მოხერხდა!"
+   },
+   "popup_item_copy_success": {
+      "message": "წარმატებით დაკოპირდა!"
+   },
+   "popup_item_download": {
+      "message": "ჩამოტვირთვა"
+   },
+   "popup_item_play": {
+      "message": "წინასწარი ნახვის დაკვრა"
+   },
+   "popup_no_resource": {
+      "message": "რესურსი არ არის"
+   },
+   "popup_no_resource_bottom": {
+      "message": "თუ თქვენი სამიზნე მედია არ არის ჩამოთვლილი ან ვერ ახერხებთ მის ჩამოტვირთვას, შეგიძლიათ სცადოთ შემდეგი გადაწყვეტილებები."
+   },
+   "popup_no_resource_lead": {
+      "message": "ზოგიერთ ვიდეოს შეიძლება დასჭირდეს დაკვრის დაწყება ამოცნობამდე. თუ ვიდეო ჯერ კიდევ არ არის დაჭერილი დაკვრის დაწყების შემდეგ, სცადეთ ჩაწერა."
+   },
+   "popup_option": {
+      "message": "პარამეტრები"
+   },
+   "popup_option_block": {
+      "message": "დომენის დაბლოკვა"
+   },
+   "popup_option_block_empty": {
+      "message": "დაბლოკილი დომენები არ არის"
+   },
+   "popup_option_setup_success": {
+      "message": "პარამეტრები წარმატებით შეინახა!"
+   },
+   "popup_option_size": {
+      "message": "ზომის ფილტრი"
+   },
+   "popup_option_size_max": {
+      "message": "ზედა ზღვარი"
+   },
+   "popup_option_size_min": {
+      "message": "ქვედა ზღვარი"
+   },
+   "popup_option_size_tooltip": {
+      "message": "რესურსები ქვედა ზღვარზე დაბალი ან ზედა ზღვარზე მაღალი ზომებით არ იქნება დაჭერილი. ერთეული არის KB. დააყენეთ 0 ზღვარის გარეშე."
+   },
+   "popup_option_tip": {
+      "message": "რჩევის პარამეტრები"
+   },
+   "popup_option_tip_block": {
+      "message": "დომენების დაბლოკვისას რჩევის ჩვენება"
+   },
+   "popup_option_tooltip": {
+      "message": "შემდეგი დომენებიდან რესურსები არ იქნება დაჭერილი"
+   },
+   "popup_play_tip": {
+      "message": "ზოგიერთი ვიდეო შეიძლება არ იქნას დაჭერილი თუ არ იკვრება."
+   },
+   "popup_record": {
+      "message": "ჩაწერა"
+   },
+   "popup_record_mode": {
+      "message": "ჩაწერის რეჟიმი"
+   },
+   "popup_record_mode_default": {
+      "message": "ნაგულისხმევ რეჟიმად დაყენება"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "ამ ვებ საიტზე ვიდეოების შემდეგ ჩაწერისას, აქ არჩეული რეჟიმი გამოიყენება ნაგულისხმევად."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "გთხოვთ აირჩიოთ ჩაწერის რეჟიმი"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (ბუფერის რეჟიმი)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "ჩაწერს პლეიერის ბუფერს. უპირატესობა არის ის, რომ შეუძლია ჩაწერის პროცესის დაჩქარება დაკვრის დაჩქარებით და ბუფერის სეგმენტების გამოტოვებით. ნაკლი არის უფრო ცუდი თავსებადობა და შეიძლება კარგად ვერ მართოს სპეციალური სტრუქტურის მქონე მედია ნაკადები."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (ეკრანის ჩაწერის რეჟიმი)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "ჩაწერს პლეიერის ეკრანს და ხმას. აქვს უკეთესი თავსებადობა MSE-ზე, მაგრამ ნაკლი არის ის, რომ ვერ შეძლებს ჩაწერის პროცესის დაჩქარებას დაკვრის დაჩქარებით ან ბუფერის სეგმენტების გამოტოვებით. რეკომენდებულია ცოცხალი ნაკადებისთვის და ვიდეოებისთვის, რომლებიც ვერ ჩაიწერება MSE-ის გამოყენებით."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "რეჟიმის შეცვლა"
+   },
+   "popup_record_no_media_tips": {
+      "message": "ჩასაწერი ვიდეო ვერ მოიძებნა. თუ ვიდეო არსებობს და შეიძლება დაიკვრას, შეამოწმეთ ვიდეო დადუმებული არ არის და ჩართეთ ხმა!"
+   },
+   "popup_record_start": {
+      "message": "ჩაწერის დაწყება"
+   }
+}

@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "捕获并下载网页视频、HLS流媒体和直播内容。"
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS流媒体视频下载器"
+   },
+   "modal_record": {
+      "message": "录制"
+   },
+   "modal_record_end": {
+      "message": "结束"
+   },
+   "modal_record_start": {
+      "message": "开始"
+   },
+   "popup_disable": {
+      "message": "抱歉，我们无法从此页面下载视频。"
+   },
+   "popup_disable_detail": {
+      "message": "了解更多"
+   },
+   "popup_home": {
+      "message": "主页"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "未找到可用视频！"
+   },
+   "popup_inject_capture_off": {
+      "message": "已为此站点启用基于内容的捕获"
+   },
+   "popup_inject_capture_on": {
+      "message": "为此站点启用基于内容的捕获"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "某些特殊类型的m3u8播放列表可能无法自动检测！启用此选项可从页面内容中检测（如果可用）。注意：如果此选项不起作用，请关闭它以避免消耗更多系统资源！"
+   },
+   "popup_item_block": {
+      "message": "过滤此域名的所有资源"
+   },
+   "popup_item_block_error": {
+      "message": "最多只能屏蔽30个域名！"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "确认"
+   },
+   "popup_item_block_modal_content": {
+      "message": "确定要屏蔽此域名的所有资源吗？屏蔽后，您可以在设置中管理此选项。"
+   },
+   "popup_item_block_modal_title": {
+      "message": "屏蔽域名"
+   },
+   "popup_item_block_success": {
+      "message": "域名屏蔽成功！"
+   },
+   "popup_item_copy": {
+      "message": "复制链接"
+   },
+   "popup_item_copy_error": {
+      "message": "复制失败！"
+   },
+   "popup_item_copy_success": {
+      "message": "复制成功！"
+   },
+   "popup_item_download": {
+      "message": "下载"
+   },
+   "popup_item_play": {
+      "message": "播放预览"
+   },
+   "popup_no_resource": {
+      "message": "暂无资源"
+   },
+   "popup_no_resource_bottom": {
+      "message": "如果您的目标媒体未列出或下载失败，可以尝试以下解决方案。"
+   },
+   "popup_no_resource_lead": {
+      "message": "某些视频需要开始播放后才能被检测到,如果视频开始播放后仍未被捕获,请尝试录制。"
+   },
+   "popup_option": {
+      "message": "设置"
+   },
+   "popup_option_block": {
+      "message": "屏蔽域名"
+   },
+   "popup_option_block_empty": {
+      "message": "暂无屏蔽的域名"
+   },
+   "popup_option_setup_success": {
+      "message": "设置保存成功！"
+   },
+   "popup_option_size": {
+      "message": "大小过滤"
+   },
+   "popup_option_size_max": {
+      "message": "上限"
+   },
+   "popup_option_size_min": {
+      "message": "下限"
+   },
+   "popup_option_size_tooltip": {
+      "message": "大小低于下限或高于上限的资源将不会被捕获。单位为KB。设置为0表示无限制。"
+   },
+   "popup_option_tip": {
+      "message": "提示设置"
+   },
+   "popup_option_tip_block": {
+      "message": "屏蔽域名时显示提示"
+   },
+   "popup_option_tooltip": {
+      "message": "来自以下域名的资源将不会被捕获"
+   },
+   "popup_play_tip": {
+      "message": "某些视频如果未播放可能无法被捕获。"
+   },
+   "popup_record": {
+      "message": "录制"
+   },
+   "popup_record_mode": {
+      "message": "录制模式"
+   },
+   "popup_record_mode_default": {
+      "message": "设为默认模式"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "下次在此网站录制视频时，将默认使用上面选择的模式。"
+   },
+   "popup_record_mode_error_tips": {
+      "message": "请选择录制模式"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE（缓冲模式）"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "录制播放器的缓冲区。优点是可以通过加速播放和跳过缓冲片段来加快录制过程。缺点是兼容性较差，可能无法正确处理具有特殊结构的媒体流。"
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR（屏幕录制模式）"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "录制播放器的屏幕和声音。兼容性比MSE更好，但缺点是无法通过加速播放或跳过缓冲片段来加快录制过程。推荐用于直播和无法使用MSE录制的视频。"
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "切换模式"
+   },
+   "popup_record_no_media_tips": {
+      "message": "未检测到可录制的视频。如果视频存在且可播放，请检查视频是否静音并取消静音！"
+   },
+   "popup_record_start": {
+      "message": "开始录制"
+   }
+}

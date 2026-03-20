@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "ウェブ動画、HLSストリーム、ライブコンテンツをキャプチャしてダウンロード。"
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS＆ストリーミング動画ダウンローダー"
+   },
+   "modal_record": {
+      "message": "録画"
+   },
+   "modal_record_end": {
+      "message": "終了"
+   },
+   "modal_record_start": {
+      "message": "開始"
+   },
+   "popup_disable": {
+      "message": "申し訳ありませんが、このページから動画をダウンロードできません。"
+   },
+   "popup_disable_detail": {
+      "message": "詳細を見る"
+   },
+   "popup_home": {
+      "message": "ホーム"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "利用可能な動画が見つかりません！"
+   },
+   "popup_inject_capture_off": {
+      "message": "このサイトでコンテンツベースのキャプチャが有効になっています"
+   },
+   "popup_inject_capture_on": {
+      "message": "このサイトでコンテンツベースのキャプチャを有効にする"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "特定の特殊なタイプのm3u8プレイリストは自動的に検出されない場合があります！このオプションを有効にすると、ページコンテンツから検出できます（利用可能な場合）。注意：このオプションが機能しない場合は、システムリソースの消費を避けるためにオフにしてください！"
+   },
+   "popup_item_block": {
+      "message": "このドメインのすべてのリソースをフィルタリング"
+   },
+   "popup_item_block_error": {
+      "message": "ブロックできるドメインは最大30個までです！"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "確認"
+   },
+   "popup_item_block_modal_content": {
+      "message": "このドメインのすべてのリソースをブロックしてもよろしいですか？ブロック後、設定でこのオプションを管理できます。"
+   },
+   "popup_item_block_modal_title": {
+      "message": "ドメインをブロック"
+   },
+   "popup_item_block_success": {
+      "message": "ドメインのブロックに成功しました！"
+   },
+   "popup_item_copy": {
+      "message": "リンクをコピー"
+   },
+   "popup_item_copy_error": {
+      "message": "コピーに失敗しました！"
+   },
+   "popup_item_copy_success": {
+      "message": "コピーしました！"
+   },
+   "popup_item_download": {
+      "message": "ダウンロード"
+   },
+   "popup_item_play": {
+      "message": "プレビュー再生"
+   },
+   "popup_no_resource": {
+      "message": "リソースがありません"
+   },
+   "popup_no_resource_bottom": {
+      "message": "目的のメディアがリストにない場合やダウンロードに失敗した場合は、以下の解決策をお試しください。"
+   },
+   "popup_no_resource_lead": {
+      "message": "一部の動画は再生を開始しないと検出されない場合があります。再生開始後も動画がキャプチャされない場合は、以下の方法をお試しください。"
+   },
+   "popup_option": {
+      "message": "設定"
+   },
+   "popup_option_block": {
+      "message": "ドメインをブロック"
+   },
+   "popup_option_block_empty": {
+      "message": "ブロックされたドメインはありません"
+   },
+   "popup_option_setup_success": {
+      "message": "設定を保存しました！"
+   },
+   "popup_option_size": {
+      "message": "サイズフィルター"
+   },
+   "popup_option_size_max": {
+      "message": "上限"
+   },
+   "popup_option_size_min": {
+      "message": "下限"
+   },
+   "popup_option_size_tooltip": {
+      "message": "下限未満または上限を超えるサイズのリソースはキャプチャされません。単位はKBです。0に設定すると制限なしになります。"
+   },
+   "popup_option_tip": {
+      "message": "ヒント設定"
+   },
+   "popup_option_tip_block": {
+      "message": "ドメインをブロックする際にヒントを表示"
+   },
+   "popup_option_tooltip": {
+      "message": "以下のドメインからのリソースはキャプチャされません"
+   },
+   "popup_play_tip": {
+      "message": "一部の動画は再生しないとキャプチャされない場合があります。"
+   },
+   "popup_record": {
+      "message": "録画"
+   },
+   "popup_record_mode": {
+      "message": "録画モード"
+   },
+   "popup_record_mode_default": {
+      "message": "デフォルトモードに設定"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "次回このウェブサイトで動画を録画する際、上で選択したモードがデフォルトで使用されます。"
+   },
+   "popup_record_mode_error_tips": {
+      "message": "録画モードを選択してください"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE（バッファモード）"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "プレーヤーのバッファを録画します。再生速度を上げたりバッファセグメントをスキップしたりして録画プロセスを高速化できるのが利点です。欠点は互換性が低く、特殊な構造のメディアストリームを正しく処理できない場合があることです。"
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR（画面録画モード）"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "プレーヤーの画面と音声を録画します。MSEより互換性が高いですが、再生速度を上げたりバッファセグメントをスキップしたりして録画プロセスを高速化できないのが欠点です。ライブストリームやMSEで録画できない動画に推奨されます。"
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "モードを切り替え"
+   },
+   "popup_record_no_media_tips": {
+      "message": "録画可能な動画が検出されませんでした。動画が存在し再生可能な場合は、動画がミュートされていないか確認し、ミュートを解除してください！"
+   },
+   "popup_record_start": {
+      "message": "録画開始"
+   }
+}

@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "Kama da sauke bidiyon yanar gizo, rafukan HLS da abun ciki kai tsaye."
+   },
+   "manifest_name": {
+      "message": "CatVid - Mai Sauke Bidiyon HLS da Streaming"
+   },
+   "modal_record": {
+      "message": "Rikodi"
+   },
+   "modal_record_end": {
+      "message": "Karshe"
+   },
+   "modal_record_start": {
+      "message": "Fara"
+   },
+   "popup_disable": {
+      "message": "Yi hakuri, ba za mu iya sauke bidiyo daga wannan shafi ba."
+   },
+   "popup_disable_detail": {
+      "message": "Koyi Kari"
+   },
+   "popup_home": {
+      "message": "Gida"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "Babu bidiyon da ake samu da aka samu!"
+   },
+   "popup_inject_capture_off": {
+      "message": "Kama tushen abun ciki yana kunna wannan rukunin yanar gizon"
+   },
+   "popup_inject_capture_on": {
+      "message": "Kunna kama tushen abun ciki don wannan rukunin yanar gizon"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "Wasu nau'ikan jerin m3u8 na musamman bazai iya gane su ta atomatik ba! Kunna wannan zabin yana ba da damar gane daga abun cikin shafi (idan akwai). Lura: Idan wannan zabin bai yi aiki ba, kashe shi don guje wa amfani da karin albarkatun tsarin!"
+   },
+   "popup_item_block": {
+      "message": "Tace duk albarkatun daga wannan yanki"
+   },
+   "popup_item_block_error": {
+      "message": "Kuna iya toshe har zuwa yankuna 30 kawai!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "Tabbatar"
+   },
+   "popup_item_block_modal_content": {
+      "message": "Kun tabbata kuna son toshe duk albarkatun daga wannan yanki? Bayan an toshe, za ku iya sarrafa wannan zabin a cikin saitunan."
+   },
+   "popup_item_block_modal_title": {
+      "message": "Toshe Yanki"
+   },
+   "popup_item_block_success": {
+      "message": "An toshe yankin cikin nasara!"
+   },
+   "popup_item_copy": {
+      "message": "Kwafi Hanyar Haɗi"
+   },
+   "popup_item_copy_error": {
+      "message": "Kwafin ya kasa!"
+   },
+   "popup_item_copy_success": {
+      "message": "An kwafi cikin nasara!"
+   },
+   "popup_item_download": {
+      "message": "Sauke"
+   },
+   "popup_item_play": {
+      "message": "Kunna Duba"
+   },
+   "popup_no_resource": {
+      "message": "Babu albarkatu"
+   },
+   "popup_no_resource_bottom": {
+      "message": "Idan kafar ku da kuke nema ba ta cikin jeri ba ko ba za ku iya sauke ta ba, za ku iya gwada mafita masu zuwa."
+   },
+   "popup_no_resource_lead": {
+      "message": "Wasu bidiyon na iya buƙatar fara kunna kafin a iya gane su. Idan har yanzu ba a kama bidiyon ba bayan fara kunna, gwada yin rikodi."
+   },
+   "popup_option": {
+      "message": "Saitunan"
+   },
+   "popup_option_block": {
+      "message": "Toshe Yanki"
+   },
+   "popup_option_block_empty": {
+      "message": "Babu yankuna da aka toshe"
+   },
+   "popup_option_setup_success": {
+      "message": "An adana saitunan cikin nasara!"
+   },
+   "popup_option_size": {
+      "message": "Tace Girma"
+   },
+   "popup_option_size_max": {
+      "message": "Iyakar Sama"
+   },
+   "popup_option_size_min": {
+      "message": "Iyakar Ƙasa"
+   },
+   "popup_option_size_tooltip": {
+      "message": "Albarkatun da ke da girma ƙasa da iyakar ƙasa ko sama da iyakar sama ba za a kama su ba. Naúrar ita ce KB. Sanya 0 don babu iyaka."
+   },
+   "popup_option_tip": {
+      "message": "Saitunan Shawarwari"
+   },
+   "popup_option_tip_block": {
+      "message": "Nuna shawarwari lokacin toshe yankuna"
+   },
+   "popup_option_tooltip": {
+      "message": "Albarkatun daga yankuna masu zuwa ba za a kama su ba"
+   },
+   "popup_play_tip": {
+      "message": "Wasu bidiyon bazai iya kamawa ba idan ba a kunna su ba."
+   },
+   "popup_record": {
+      "message": "Rikodi"
+   },
+   "popup_record_mode": {
+      "message": "Yanayin Rikodi"
+   },
+   "popup_record_mode_default": {
+      "message": "Saita a matsayin Yanayin Tsoho"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "Lokaci na gaba da za ku rikodi bidiyon a wannan rukunin yanar gizon, yanayin da aka zaɓa a nan za a yi amfani da shi a matsayin tsoho."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "Da fatan za a zaɓi yanayin rikodi"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (Yanayin Buffer)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "Yana yin rikodin buffer na mai kunna. Amfaninsa shine yana iya hanzarta aikin rikodi ta hanyar hanzarta kunna da tsallake sassan buffer. Rashinsa shine ƙarancin dacewa, kuma yana iya rashin sarrafa rafukan kafofin watsa labarai da ke da tsarin musamman da kyau."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (Yanayin Rikodin Allo)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "Yana yin rikodin allon da sautin mai kunna. Yana da dacewa mafi kyau fiye da MSE, amma rashinsa shine ba zai iya hanzarta aikin rikodi ta hanyar hanzarta kunna ko tsallake sassan buffer ba. Ana ba da shawarar don rafukan kai tsaye da bidiyon da ba za a iya yin rikodinsu ta amfani da MSE ba."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "Canja Yanayi"
+   },
+   "popup_record_no_media_tips": {
+      "message": "Ba a gano bidiyon da za a iya yin rikodinsa ba. Idan bidiyon yana nan kuma yana iya kunna, duba ko bidiyon ya kashe sauti kuma kunna sauti!"
+   },
+   "popup_record_start": {
+      "message": "Fara Rikodi"
+   }
+}

@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "Erfassen und laden Sie Webvideos, HLS-Streams und Live-Inhalte herunter."
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS & Streaming Video Downloader"
+   },
+   "modal_record": {
+      "message": "Aufnehmen"
+   },
+   "modal_record_end": {
+      "message": "Beenden"
+   },
+   "modal_record_start": {
+      "message": "Starten"
+   },
+   "popup_disable": {
+      "message": "Leider können wir keine Videos von dieser Seite herunterladen."
+   },
+   "popup_disable_detail": {
+      "message": "Mehr erfahren"
+   },
+   "popup_home": {
+      "message": "Startseite"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "Kein verfügbares Video gefunden!"
+   },
+   "popup_inject_capture_off": {
+      "message": "Inhaltsbasierte Erfassung ist für diese Website aktiviert"
+   },
+   "popup_inject_capture_on": {
+      "message": "Inhaltsbasierte Erfassung für diese Website aktivieren"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "Bestimmte spezielle Typen von m3u8-Wiedergabelisten werden möglicherweise nicht automatisch erkannt! Durch Aktivieren dieser Option kann die Erkennung aus dem Seiteninhalt erfolgen (falls verfügbar). Hinweis: Wenn diese Option nicht funktioniert, schalten Sie sie aus, um Systemressourcen zu sparen!"
+   },
+   "popup_item_block": {
+      "message": "Alle Ressourcen von dieser Domain filtern"
+   },
+   "popup_item_block_error": {
+      "message": "Sie können nur bis zu 30 Domains blockieren!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "Bestätigen"
+   },
+   "popup_item_block_modal_content": {
+      "message": "Möchten Sie wirklich alle Ressourcen von dieser Domain blockieren? Nach dem Blockieren können Sie diese Option in den Einstellungen verwalten."
+   },
+   "popup_item_block_modal_title": {
+      "message": "Domain blockieren"
+   },
+   "popup_item_block_success": {
+      "message": "Domain erfolgreich blockiert!"
+   },
+   "popup_item_copy": {
+      "message": "Link kopieren"
+   },
+   "popup_item_copy_error": {
+      "message": "Kopieren fehlgeschlagen!"
+   },
+   "popup_item_copy_success": {
+      "message": "Erfolgreich kopiert!"
+   },
+   "popup_item_download": {
+      "message": "Herunterladen"
+   },
+   "popup_item_play": {
+      "message": "Vorschau abspielen"
+   },
+   "popup_no_resource": {
+      "message": "Keine Ressourcen"
+   },
+   "popup_no_resource_bottom": {
+      "message": "Wenn Ihr Zielmedium nicht aufgelistet ist oder der Download fehlschlägt, können Sie die folgenden Lösungen ausprobieren."
+   },
+   "popup_no_resource_lead": {
+      "message": "Einige Videos müssen möglicherweise erst abgespielt werden, bevor sie erkannt werden können. Wenn das Video nach Beginn der Wiedergabe immer noch nicht erfasst wird, versuchen Sie die folgenden Methoden."
+   },
+   "popup_option": {
+      "message": "Einstellungen"
+   },
+   "popup_option_block": {
+      "message": "Domain blockieren"
+   },
+   "popup_option_block_empty": {
+      "message": "Keine blockierten Domains"
+   },
+   "popup_option_setup_success": {
+      "message": "Einstellungen erfolgreich gespeichert!"
+   },
+   "popup_option_size": {
+      "message": "Größenfilter"
+   },
+   "popup_option_size_max": {
+      "message": "Obergrenze"
+   },
+   "popup_option_size_min": {
+      "message": "Untergrenze"
+   },
+   "popup_option_size_tooltip": {
+      "message": "Ressourcen mit Größen unter der Untergrenze oder über der Obergrenze werden nicht erfasst. Die Einheit ist KB. Auf 0 setzen für keine Begrenzung."
+   },
+   "popup_option_tip": {
+      "message": "Tipp-Einstellungen"
+   },
+   "popup_option_tip_block": {
+      "message": "Tipp beim Blockieren von Domains anzeigen"
+   },
+   "popup_option_tooltip": {
+      "message": "Ressourcen von den folgenden Domains werden nicht erfasst"
+   },
+   "popup_play_tip": {
+      "message": "Einige Videos werden möglicherweise nicht erfasst, wenn sie nicht abgespielt werden."
+   },
+   "popup_record": {
+      "message": "Aufnehmen"
+   },
+   "popup_record_mode": {
+      "message": "Aufnahmemodus"
+   },
+   "popup_record_mode_default": {
+      "message": "Als Standardmodus festlegen"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "Beim nächsten Aufnehmen von Videos auf dieser Website wird standardmäßig der oben ausgewählte Modus verwendet."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "Bitte wählen Sie einen Aufnahmemodus"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (Puffermodus)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "Nimmt den Puffer des Players auf. Der Vorteil ist, dass Sie den Aufnahmeprozess durch Beschleunigen der Wiedergabe und Überspringen von Puffersegmenten beschleunigen können. Der Nachteil ist eine geringere Kompatibilität und möglicherweise keine korrekte Verarbeitung von Medienstreams mit speziellen Strukturen."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (Bildschirmaufnahmemodus)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "Nimmt den Bildschirm und den Ton des Players auf. Es hat eine bessere Kompatibilität als MSE, aber der Nachteil ist, dass Sie den Aufnahmeprozess nicht durch Beschleunigen der Wiedergabe oder Überspringen von Puffersegmenten beschleunigen können. Empfohlen für Live-Streams und Videos, die nicht mit MSE aufgenommen werden können."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "Modus wechseln"
+   },
+   "popup_record_no_media_tips": {
+      "message": "Kein aufnehmbares Video erkannt. Wenn das Video existiert und abspielbar ist, überprüfen Sie bitte, ob das Video stummgeschaltet ist, und heben Sie die Stummschaltung auf!"
+   },
+   "popup_record_start": {
+      "message": "Aufnahme starten"
+   }
+}

@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "የድር ቪዲዮዎችን፣ HLS ዥረቶችን እና ቀጥታ ይዘቶችን ይያዙ እና ያውርዱ።"
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS እና ዥረት ቪዲዮ አውራጅ"
+   },
+   "modal_record": {
+      "message": "ቅዳ"
+   },
+   "modal_record_end": {
+      "message": "ጨርስ"
+   },
+   "modal_record_start": {
+      "message": "ጀምር"
+   },
+   "popup_disable": {
+      "message": "ይቅርታ፣ ከዚህ ገጽ ቪዲዮ ማውረድ አንችልም።"
+   },
+   "popup_disable_detail": {
+      "message": "የበለጠ ለመረዳት"
+   },
+   "popup_home": {
+      "message": "ቤት"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "ምንም የሚገኝ ቪዲዮ አልተገኘም!"
+   },
+   "popup_inject_capture_off": {
+      "message": "በይዘት ላይ የተመሰረተ ማንሳት ለዚህ ጣቢያ ነቅቷል"
+   },
+   "popup_inject_capture_on": {
+      "message": "ለዚህ ጣቢያ በይዘት ላይ የተመሰረተ ማንሳትን አንቃ"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "አንዳንድ ልዩ የm3u8 ዝርዝር ዓይነቶች በራስ-ሰር ላይታወቁ ይችላሉ! ይህንን አማራጭ ማንቃት ከገጹ ይዘት ማወቅን ያስችላል (ካለ)። ማስታወሻ: ይህ አማራጭ ካልሰራ፣ ተጨማሪ የስርዓት ሀብቶችን ከመጠቀም ለማስቀረት ያጥፉት!"
+   },
+   "popup_item_block": {
+      "message": "ከዚህ ጎራ ሁሉንም ሀብቶች አጣራ"
+   },
+   "popup_item_block_error": {
+      "message": "እስከ 30 ጎራዎች ብቻ ማገድ ይችላሉ!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "አረጋግጥ"
+   },
+   "popup_item_block_modal_content": {
+      "message": "ከዚህ ጎራ ሁሉንም ሀብቶች ማገድ እንደሚፈልጉ እርግጠኛ ነዎት? ከተገደበ በኋላ፣ ይህንን አማራጭ በቅንብሮች ውስጥ ማስተዳደር ይችላሉ።"
+   },
+   "popup_item_block_modal_title": {
+      "message": "ጎራ አግድ"
+   },
+   "popup_item_block_success": {
+      "message": "ጎራ በተሳካ ሁኔታ ተገድቧል!"
+   },
+   "popup_item_copy": {
+      "message": "ሊንክ ቅዳ"
+   },
+   "popup_item_copy_error": {
+      "message": "መቅዳት አልተሳካም!"
+   },
+   "popup_item_copy_success": {
+      "message": "በተሳካ ሁኔታ ተቀድቷል!"
+   },
+   "popup_item_download": {
+      "message": "አውርድ"
+   },
+   "popup_item_play": {
+      "message": "ቅድመ እይታ ተጫወት"
+   },
+   "popup_no_resource": {
+      "message": "ምንም ሀብት የለም"
+   },
+   "popup_no_resource_bottom": {
+      "message": "የታለመው ሚዲያዎ ካልተዘረዘረ ወይም ማውረድ ካልቻሉ፣ የሚከተሉትን መፍትሄዎች መሞከር ይችላሉ።"
+   },
+   "popup_no_resource_lead": {
+      "message": "አንዳንድ ቪዲዮዎች ከመታወቃቸው በፊት መጫወት መጀመር ሊያስፈልጋቸው ይችላል። ቪዲዮው ከመጫወት ጀምሮ በኋላ አሁንም ካልተያዘ፣ መቅዳትን ይሞክሩ።"
+   },
+   "popup_option": {
+      "message": "ቅንብሮች"
+   },
+   "popup_option_block": {
+      "message": "ጎራ አግድ"
+   },
+   "popup_option_block_empty": {
+      "message": "ምንም የተገደቡ ጎራዎች የሉም"
+   },
+   "popup_option_setup_success": {
+      "message": "ቅንብሮች በተሳካ ሁኔታ ተቀምጠዋል!"
+   },
+   "popup_option_size": {
+      "message": "የመጠን ማጣሪያ"
+   },
+   "popup_option_size_max": {
+      "message": "የላይኛው ገደብ"
+   },
+   "popup_option_size_min": {
+      "message": "የታችኛው ገደብ"
+   },
+   "popup_option_size_tooltip": {
+      "message": "ከታችኛው ገደብ በታች ወይም ከላይኛው ገደብ በላይ ያሉ መጠኖች ያላቸው ሀብቶች አይያዙም። አሃዱ KB ነው። ምንም ገደብ ለሌለው 0 ያስቀምጡ።"
+   },
+   "popup_option_tip": {
+      "message": "የምክር ቅንብሮች"
+   },
+   "popup_option_tip_block": {
+      "message": "ጎራዎችን በሚገድቡበት ጊዜ ምክር አሳይ"
+   },
+   "popup_option_tooltip": {
+      "message": "ከሚከተሉት ጎራዎች ሀብቶች አይያዙም"
+   },
+   "popup_play_tip": {
+      "message": "አንዳንድ ቪዲዮዎች ካልተጫወቱ ላይያዙ ይችላሉ።"
+   },
+   "popup_record": {
+      "message": "ቅዳ"
+   },
+   "popup_record_mode": {
+      "message": "የመቅዳት ሁነታ"
+   },
+   "popup_record_mode_default": {
+      "message": "እንደ ነባሪ ሁነታ አስቀምጥ"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "በዚህ ድር ጣቢያ ላይ ቪዲዮዎችን በሚቀጥለው ጊዜ በሚቀዱበት ጊዜ፣ እዚህ የተመረጠው ሁነታ እንደ ነባሪ ይጠቀማል።"
+   },
+   "popup_record_mode_error_tips": {
+      "message": "እባክዎን የመቅዳት ሁነታ ይምረጡ"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (የቋት ሁነታ)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "የተጫዋቹን ቋት ይቀዳል። ጥቅሙ የመቅዳት ሂደቱን በመጫወት ፍጥነት በማፋጠን እና የቋት ክፍሎችን በመዝለል ማፋጠን መቻሉ ነው። ጉዳቱ ደካማ ተኳኋኝነት እና ልዩ መዋቅር ያላቸውን የሚዲያ ዥረቶች በደንብ ላይይዝ ይችላል።"
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (የስክሪን መቅዳት ሁነታ)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "የተጫዋቹን ስክሪን እና ድምጽ ይቀዳል። ከMSE የተሻለ ተኳኋኝነት አለው፣ ነገር ግን ጉዳቱ የመቅዳት ሂደቱን በመጫወት ፍጥነት በማፋጠን ወይም የቋት ክፍሎችን በመዝለል ማፋጠን አይችልም። ለቀጥታ ዥረቶች እና በMSE ሊቀዱ ለማይችሉ ቪዲዮዎች ይመከራል።"
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "ሁነታ ቀይር"
+   },
+   "popup_record_no_media_tips": {
+      "message": "ሊቀዳ የሚችል ቪዲዮ አልተገኘም። ቪዲዮው ካለ እና ሊጫወት ከቻለ፣ ቪዲዮው ድምጹ ጠፍቶ እንዳልሆነ ይፈትሹ እና ድምጹን ያብሩ!"
+   },
+   "popup_record_start": {
+      "message": "መቅዳት ጀምር"
+   }
+}

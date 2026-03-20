@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "לכדו והורידו סרטוני אינטרנט, זרמי HLS ותוכן חי."
+   },
+   "manifest_name": {
+      "message": "CatVid - מוריד סרטוני HLS וסטרימינג"
+   },
+   "modal_record": {
+      "message": "הקלטה"
+   },
+   "modal_record_end": {
+      "message": "סיום"
+   },
+   "modal_record_start": {
+      "message": "התחלה"
+   },
+   "popup_disable": {
+      "message": "מצטערים, איננו יכולים להוריד סרטונים מדף זה."
+   },
+   "popup_disable_detail": {
+      "message": "למד עוד"
+   },
+   "popup_home": {
+      "message": "בית"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "לא נמצא סרטון זמין!"
+   },
+   "popup_inject_capture_off": {
+      "message": "לכידה מבוססת תוכן מופעלת עבור אתר זה"
+   },
+   "popup_inject_capture_on": {
+      "message": "הפעל לכידה מבוססת תוכן עבור אתר זה"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "סוגים מיוחדים מסוימים של רשימות m3u8 עשויים לא להתגלות אוטומטית! הפעלת אפשרות זו מאפשרת זיהוי מתוכן הדף (אם זמין). הערה: אם אפשרות זו לא עובדת, כבה אותה כדי להימנע מצריכת משאבי מערכת נוספים!"
+   },
+   "popup_item_block": {
+      "message": "סנן את כל המשאבים מדומיין זה"
+   },
+   "popup_item_block_error": {
+      "message": "אתה יכול לחסום עד 30 דומיינים בלבד!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "אישור"
+   },
+   "popup_item_block_modal_content": {
+      "message": "האם אתה בטוח שברצונך לחסום את כל המשאבים מדומיין זה? לאחר החסימה, תוכל לנהל אפשרות זו בהגדרות."
+   },
+   "popup_item_block_modal_title": {
+      "message": "חסום דומיין"
+   },
+   "popup_item_block_success": {
+      "message": "הדומיין נחסם בהצלחה!"
+   },
+   "popup_item_copy": {
+      "message": "העתק קישור"
+   },
+   "popup_item_copy_error": {
+      "message": "ההעתקה נכשלה!"
+   },
+   "popup_item_copy_success": {
+      "message": "הועתק בהצלחה!"
+   },
+   "popup_item_download": {
+      "message": "הורד"
+   },
+   "popup_item_play": {
+      "message": "תצוגה מקדימה"
+   },
+   "popup_no_resource": {
+      "message": "אין משאבים"
+   },
+   "popup_no_resource_bottom": {
+      "message": "אם המדיה המיועדת שלך לא רשומה או נכשלת בהורדה, תוכל לנסות את הפתרונות הבאים."
+   },
+   "popup_no_resource_lead": {
+      "message": "חלק מהסרטונים עשויים להזדקק להתחלת הפעלה לפני שניתן לזהות אותם. אם הסרטון עדיין לא נתפס לאחר תחילת ההפעלה, נסה להקליט."
+   },
+   "popup_option": {
+      "message": "הגדרות"
+   },
+   "popup_option_block": {
+      "message": "חסום דומיין"
+   },
+   "popup_option_block_empty": {
+      "message": "אין דומיינים חסומים"
+   },
+   "popup_option_setup_success": {
+      "message": "ההגדרות נשמרו בהצלחה!"
+   },
+   "popup_option_size": {
+      "message": "מסנן גודל"
+   },
+   "popup_option_size_max": {
+      "message": "גבול עליון"
+   },
+   "popup_option_size_min": {
+      "message": "גבול תחתון"
+   },
+   "popup_option_size_tooltip": {
+      "message": "משאבים עם גדלים מתחת לגבול התחתון או מעל הגבול העליון לא ייתפסו. היחידה היא KB. הגדר ל-0 ללא הגבלה."
+   },
+   "popup_option_tip": {
+      "message": "הגדרות טיפים"
+   },
+   "popup_option_tip_block": {
+      "message": "הצג טיפ בעת חסימת דומיינים"
+   },
+   "popup_option_tooltip": {
+      "message": "משאבים מהדומיינים הבאים לא ייתפסו"
+   },
+   "popup_play_tip": {
+      "message": "חלק מהסרטונים עשויים לא להיתפס אם לא מופעלים."
+   },
+   "popup_record": {
+      "message": "הקלטה"
+   },
+   "popup_record_mode": {
+      "message": "מצב הקלטה"
+   },
+   "popup_record_mode_default": {
+      "message": "הגדר כמצב ברירת מחדל"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "בעת הקלטת סרטונים באתר זה בפעם הבאה, המצב שנבחר למעלה ישמש כברירת מחדל."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "אנא בחר מצב הקלטה"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (מצב חוצץ)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "מקליט את החוצץ של הנגן. היתרון שלו הוא שאתה יכול להאיץ את תהליך ההקלטה על ידי האצת ההפעלה ודילוג על קטעי חוצץ. החיסרון שלו הוא תאימות גרועה יותר, ועשוי לא לטפל כראוי בזרמי מדיה עם מבנים מיוחדים."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (מצב הקלטת מסך)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "מקליט את המסך והקול של הנגן. יש לו תאימות טובה יותר מ-MSE, אבל החיסרון שלו הוא שאתה לא יכול להאיץ את תהליך ההקלטה על ידי האצת ההפעלה או דילוג על קטעי חוצץ. מומלץ לשידורים חיים וסרטונים שלא ניתן להקליט באמצעות MSE."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "החלף מצב"
+   },
+   "popup_record_no_media_tips": {
+      "message": "לא זוהה סרטון הניתן להקלטה. אם הסרטון קיים וניתן להפעלה, בדוק אם הסרטון מושתק והפעל את הקול!"
+   },
+   "popup_record_start": {
+      "message": "התחל הקלטה"
+   }
+}

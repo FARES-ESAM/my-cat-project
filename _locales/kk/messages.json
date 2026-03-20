@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "Веб бейнелерді, HLS ағындарын және тікелей мазмұнды түсіру және жүктеп алу."
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS және ағындық бейне жүктеуші"
+   },
+   "modal_record": {
+      "message": "Жазу"
+   },
+   "modal_record_end": {
+      "message": "Аяқтау"
+   },
+   "modal_record_start": {
+      "message": "Бастау"
+   },
+   "popup_disable": {
+      "message": "Кешіріңіз, біз осы беттен бейнені жүктей алмаймыз."
+   },
+   "popup_disable_detail": {
+      "message": "Көбірек білу"
+   },
+   "popup_home": {
+      "message": "Үй"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "Қолжетімді бейне табылмады!"
+   },
+   "popup_inject_capture_off": {
+      "message": "Мазмұнға негізделген түсіру осы сайт үшін қосылған"
+   },
+   "popup_inject_capture_on": {
+      "message": "Осы сайт үшін мазмұнға негізделген түсіруді қосу"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "Кейбір арнайы m3u8 ойнату тізімдері автоматты түрде танылмауы мүмкін! Осы опцияны қосу бет мазмұнынан танып білуге мүмкіндік береді (егер қолжетімді болса). Ескерту: Егер бұл опция жұмыс істемесе, жүйе ресурстарын көп пайдаланудан аулақ болу үшін оны өшіріңіз!"
+   },
+   "popup_item_block": {
+      "message": "Осы доменнен барлық ресурстарды сүзу"
+   },
+   "popup_item_block_error": {
+      "message": "Сіз тек 30 доменге дейін бұғаттай аласыз!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "Растау"
+   },
+   "popup_item_block_modal_content": {
+      "message": "Осы доменнен барлық ресурстарды бұғаттағыңыз келетініне сенімдісіз бе? Бұғатталғаннан кейін, сіз бұл опцияны параметрлерде басқара аласыз."
+   },
+   "popup_item_block_modal_title": {
+      "message": "Доменді бұғаттау"
+   },
+   "popup_item_block_success": {
+      "message": "Домен сәтті бұғатталды!"
+   },
+   "popup_item_copy": {
+      "message": "Сілтемені көшіру"
+   },
+   "popup_item_copy_error": {
+      "message": "Көшіру сәтсіз аяқталды!"
+   },
+   "popup_item_copy_success": {
+      "message": "Сәтті көшірілді!"
+   },
+   "popup_item_download": {
+      "message": "Жүктеп алу"
+   },
+   "popup_item_play": {
+      "message": "Алдын ала қарауды ойнату"
+   },
+   "popup_no_resource": {
+      "message": "Ресурс жоқ"
+   },
+   "popup_no_resource_bottom": {
+      "message": "Егер мақсатты медиаңыз тізімде жоқ болса немесе оны жүктей алмасаңыз, келесі шешімдерді қолданып көруіңізге болады."
+   },
+   "popup_no_resource_lead": {
+      "message": "Кейбір бейнелер танылмас бұрын ойнатуды бастауды талап етуі мүмкін. Егер ойнату басталғаннан кейін бейне әлі де ұсталмаса, жазуды қолданып көріңіз."
+   },
+   "popup_option": {
+      "message": "Параметрлер"
+   },
+   "popup_option_block": {
+      "message": "Доменді бұғаттау"
+   },
+   "popup_option_block_empty": {
+      "message": "Бұғатталған домендер жоқ"
+   },
+   "popup_option_setup_success": {
+      "message": "Параметрлер сәтті сақталды!"
+   },
+   "popup_option_size": {
+      "message": "Өлшем сүзгісі"
+   },
+   "popup_option_size_max": {
+      "message": "Жоғарғы шек"
+   },
+   "popup_option_size_min": {
+      "message": "Төменгі шек"
+   },
+   "popup_option_size_tooltip": {
+      "message": "Төменгі шектен төмен немесе жоғарғы шектен жоғары өлшемдері бар ресурстар ұсталмайды. Бірлік KB болып табылады. Шектеусіз үшін 0 қойыңыз."
+   },
+   "popup_option_tip": {
+      "message": "Кеңес параметрлері"
+   },
+   "popup_option_tip_block": {
+      "message": "Домендерді бұғаттаған кезде кеңес көрсету"
+   },
+   "popup_option_tooltip": {
+      "message": "Келесі домендердің ресурстары ұсталмайды"
+   },
+   "popup_play_tip": {
+      "message": "Кейбір бейнелер ойнатылмаса ұсталмауы мүмкін."
+   },
+   "popup_record": {
+      "message": "Жазу"
+   },
+   "popup_record_mode": {
+      "message": "Жазу режимі"
+   },
+   "popup_record_mode_default": {
+      "message": "Әдепкі режим ретінде орнату"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "Осы веб-сайтта бейнелерді келесі жолы жазған кезде, мұнда таңдалған режим әдепкі ретінде пайдаланылады."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "Жазу режимін таңдаңыз"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (Буфер режимі)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "Ойнатқыш буферін жазады. Артықшылығы - ойнатуды жылдамдату және буфер сегменттерін өткізіп жіберу арқылы жазу процесін жылдамдата алады. Кемшілігі - нашар үйлесімділік және арнайы құрылымы бар медиа ағындарын жақсы өңдей алмауы мүмкін."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (Экранды жазу режимі)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "Ойнатқыштың экраны мен дыбысын жазады. MSE-ден жақсы үйлесімділікке ие, бірақ кемшілігі - ойнатуды жылдамдату немесе буфер сегменттерін өткізіп жіберу арқылы жазу процесін жылдамдата алмайды. Тікелей ағындар және MSE арқылы жазылмайтын бейнелер үшін ұсынылады."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "Режимді ауыстыру"
+   },
+   "popup_record_no_media_tips": {
+      "message": "Жазуға болатын бейне табылмады. Егер бейне бар болса және ойнатылса, бейненің дыбысы өшірілген жоқ екенін тексеріп, дыбысты қосыңыз!"
+   },
+   "popup_record_start": {
+      "message": "Жазуды бастау"
+   }
+}

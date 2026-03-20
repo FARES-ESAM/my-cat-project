@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "Вэб видео, HLS урсгал болон шууд контентыг барьж татаж авах."
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS болон стриминг видео татагч"
+   },
+   "modal_record": {
+      "message": "Бичих"
+   },
+   "modal_record_end": {
+      "message": "Дуусгах"
+   },
+   "modal_record_start": {
+      "message": "Эхлэх"
+   },
+   "popup_disable": {
+      "message": "Уучлаарай, бид энэ хуудаснаас видео татаж чадахгүй байна."
+   },
+   "popup_disable_detail": {
+      "message": "Илүү мэдэх"
+   },
+   "popup_home": {
+      "message": "Гэр"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "Боломжтой видео олдсонгүй!"
+   },
+   "popup_inject_capture_off": {
+      "message": "Контент дээр суурилсан барих нь энэ сайтад идэвхжсэн"
+   },
+   "popup_inject_capture_on": {
+      "message": "Энэ сайтад контент дээр суурилсан барихыг идэвхжүүлэх"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "Зарим тусгай m3u8 тоглуулах жагсаалтын төрлүүд автоматаар танигдахгүй байж болно! Энэ сонголтыг идэвхжүүлэх нь хуудасны контентоос танихыг боломжтой болгодог (хэрэв боломжтой бол). Тэмдэглэл: Хэрэв энэ сонголт ажиллахгүй бол системийн нэмэлт нөөц ашиглахаас зайлсхийхийн тулд үүнийг унтраа!"
+   },
+   "popup_item_block": {
+      "message": "Энэ доменоос бүх нөөцийг шүүх"
+   },
+   "popup_item_block_error": {
+      "message": "Та зөвхөн 30 домен хүртэл хаах боломжтой!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "Баталгаажуулах"
+   },
+   "popup_item_block_modal_content": {
+      "message": "Та энэ доменоос бүх нөөцийг хаахыг хүсч байна уу? Хаасны дараа та энэ сонголтыг тохиргоонд удирдах боломжтой."
+   },
+   "popup_item_block_modal_title": {
+      "message": "Домен хаах"
+   },
+   "popup_item_block_success": {
+      "message": "Домен амжилттай хаагдлаа!"
+   },
+   "popup_item_copy": {
+      "message": "Холбоос хуулах"
+   },
+   "popup_item_copy_error": {
+      "message": "Хуулах амжилтгүй боллоо!"
+   },
+   "popup_item_copy_success": {
+      "message": "Амжилттай хуулагдлаа!"
+   },
+   "popup_item_download": {
+      "message": "Татах"
+   },
+   "popup_item_play": {
+      "message": "Урьдчилан үзэх тоглуулах"
+   },
+   "popup_no_resource": {
+      "message": "Нөөц байхгүй"
+   },
+   "popup_no_resource_bottom": {
+      "message": "Хэрэв таны зорилтот медиа жагсаалтад байхгүй эсвэл та үүнийг татаж чадахгүй бол дараах шийдлүүдийг туршиж болно."
+   },
+   "popup_no_resource_lead": {
+      "message": "Зарим видео танигдахаас өмнө тоглож эхлэх шаардлагатай байж болно. Хэрэв тоглож эхэлсний дараа видео барьж чадаагүй бол бичихийг оролдоно уу."
+   },
+   "popup_option": {
+      "message": "Тохиргоо"
+   },
+   "popup_option_block": {
+      "message": "Домен хаах"
+   },
+   "popup_option_block_empty": {
+      "message": "Хаагдсан домен байхгүй"
+   },
+   "popup_option_setup_success": {
+      "message": "Тохиргоо амжилттай хадгалагдлаа!"
+   },
+   "popup_option_size": {
+      "message": "Хэмжээний шүүлтүүр"
+   },
+   "popup_option_size_max": {
+      "message": "Дээд хязгаар"
+   },
+   "popup_option_size_min": {
+      "message": "Доод хязгаар"
+   },
+   "popup_option_size_tooltip": {
+      "message": "Доод хязгаараас доош эсвэл дээд хязгаараас дээш хэмжээтэй нөөцүүд барьж авахгүй. Нэгж нь KB юм. Хязгааргүйн тулд 0 тавина уу."
+   },
+   "popup_option_tip": {
+      "message": "Зөвлөмжийн тохиргоо"
+   },
+   "popup_option_tip_block": {
+      "message": "Домен хаах үед зөвлөмж харуулах"
+   },
+   "popup_option_tooltip": {
+      "message": "Дараах доменуудын нөөцүүд барьж авахгүй"
+   },
+   "popup_play_tip": {
+      "message": "Зарим видео тоглуулахгүй бол барьж авахгүй байж болно."
+   },
+   "popup_record": {
+      "message": "Бичих"
+   },
+   "popup_record_mode": {
+      "message": "Бичих горим"
+   },
+   "popup_record_mode_default": {
+      "message": "Үндсэн горим болгож тохируулах"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "Энэ вэб сайт дээр дараа удаа видео бичих үед энд сонгосон горим үндсэн болгон ашиглагдана."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "Бичих горимыг сонгоно уу"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (Буфер горим)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "Тоглуулагчийн буферийг бичдэг. Давуу тал нь тоглуулалтыг хурдасгаж, буферийн хэсгүүдийг алгасах замаар бичих үйл явцыг хурдасгах боломжтой. Сул тал нь муу нийцтэй байдал, тусгай бүтэцтэй медиа урсгалыг сайн удирдаж чадахгүй байж болно."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (Дэлгэц бичих горим)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "Тоглуулагчийн дэлгэц болон дууг бичдэг. MSE-ээс илүү сайн нийцтэй байдалтай боловч сул тал нь тоглуулалтыг хурдасгах эсвэл буферийн хэсгүүдийг алгасах замаар бичих үйл явцыг хурдасгах боломжгүй. Шууд урсгал болон MSE ашиглан бичиж болохгүй видеонд зөвлөдөг."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "Горим солих"
+   },
+   "popup_record_no_media_tips": {
+      "message": "Бичиж болох видео олдсонгүй. Хэрэв видео байгаа бөгөөд тоглуулж чадах бол видео дуугүй эсэхийг шалгаад дууг асаана уу!"
+   },
+   "popup_record_start": {
+      "message": "Бичих эхлэх"
+   }
+}

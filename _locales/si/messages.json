@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "වෙබ් වීඩියෝ, HLS ප්‍රවාහ සහ සජීවී අන්තර්ගත ග්‍රහණය කර බාගත කරන්න."
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS සහ ප්‍රවාහ වීඩියෝ බාගතකරු"
+   },
+   "modal_record": {
+      "message": "පටිගත කරන්න"
+   },
+   "modal_record_end": {
+      "message": "අවසානය"
+   },
+   "modal_record_start": {
+      "message": "ආරම්භ කරන්න"
+   },
+   "popup_disable": {
+      "message": "කණගාටුයි, අපට මෙම පිටුවෙන් වීඩියෝ බාගත කළ නොහැක."
+   },
+   "popup_disable_detail": {
+      "message": "වැඩිදුර දැනගන්න"
+   },
+   "popup_home": {
+      "message": "මුල් පිටුව"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "කිසිදු ලබා ගත හැකි වීඩියෝවක් සොයා ගත නොහැකි විය!"
+   },
+   "popup_inject_capture_off": {
+      "message": "අන්තර්ගත පදනම් වූ ග්‍රහණය මෙම වෙබ් අඩවිය සඳහා සක්‍රිය කර ඇත"
+   },
+   "popup_inject_capture_on": {
+      "message": "මෙම වෙබ් අඩවිය සඳහා අන්තර්ගත පදනම් වූ ග්‍රහණය සක්‍රිය කරන්න"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "සමහර විශේෂ m3u8 ධාවන ලැයිස්තු වර්ග ස්වයංක්‍රීයව හඳුනා නොගත හැකිය! මෙම විකල්පය සක්‍රිය කිරීම පිටුවේ අන්තර්ගතයෙන් හඳුනා ගැනීමට ඉඩ සලසයි (ලබා ගත හැකි නම්). සටහන: මෙම විකල්පය ක්‍රියා නොකරන්නේ නම්, අමතර පද්ධති සම්පත් භාවිතා කිරීම වළක්වා ගැනීම සඳහා එය අක්‍රිය කරන්න!"
+   },
+   "popup_item_block": {
+      "message": "මෙම වසමෙන් සියලුම සම්පත් පෙරහන් කරන්න"
+   },
+   "popup_item_block_error": {
+      "message": "ඔබට වසම් 30ක් දක්වා පමණක් අවහිර කළ හැකිය!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "තහවුරු කරන්න"
+   },
+   "popup_item_block_modal_content": {
+      "message": "ඔබට මෙම වසමෙන් සියලුම සම්පත් අවහිර කිරීමට අවශ්‍ය බව විශ්වාසද? අවහිර කිරීමෙන් පසුව, ඔබට සැකසීම්වල මෙම විකල්පය කළමනාකරණය කළ හැකිය."
+   },
+   "popup_item_block_modal_title": {
+      "message": "වසම අවහිර කරන්න"
+   },
+   "popup_item_block_success": {
+      "message": "වසම සාර්ථකව අවහිර කරන ලදී!"
+   },
+   "popup_item_copy": {
+      "message": "සබැඳිය පිටපත් කරන්න"
+   },
+   "popup_item_copy_error": {
+      "message": "පිටපත් කිරීම අසාර්ථක විය!"
+   },
+   "popup_item_copy_success": {
+      "message": "සාර්ථකව පිටපත් කරන ලදී!"
+   },
+   "popup_item_download": {
+      "message": "බාගත කරන්න"
+   },
+   "popup_item_play": {
+      "message": "පෙරදසුන ධාවනය කරන්න"
+   },
+   "popup_no_resource": {
+      "message": "සම්පත් නැත"
+   },
+   "popup_no_resource_bottom": {
+      "message": "ඔබේ ඉලක්කගත මාධ්‍ය ලැයිස්තුගත නොවී ඇත්නම් හෝ ඔබට එය බාගත කළ නොහැකි නම්, ඔබට පහත විසඳුම් උත්සාහ කළ හැකිය."
+   },
+   "popup_no_resource_lead": {
+      "message": "සමහර වීඩියෝ හඳුනා ගැනීමට පෙර ධාවනය ආරම්භ කිරීම අවශ්‍ය විය හැකිය. ධාවනය ආරම්භ කිරීමෙන් පසුව වීඩියෝව තවමත් ග්‍රහණය කර නොමැති නම්, පටිගත කිරීම උත්සාහ කරන්න."
+   },
+   "popup_option": {
+      "message": "සැකසීම්"
+   },
+   "popup_option_block": {
+      "message": "වසම අවහිර කරන්න"
+   },
+   "popup_option_block_empty": {
+      "message": "අවහිර කරන ලද වසම් නැත"
+   },
+   "popup_option_setup_success": {
+      "message": "සැකසීම් සාර්ථකව සුරකින ලදී!"
+   },
+   "popup_option_size": {
+      "message": "ප්‍රමාණ පෙරහන"
+   },
+   "popup_option_size_max": {
+      "message": "ඉහළ සීමාව"
+   },
+   "popup_option_size_min": {
+      "message": "පහළ සීමාව"
+   },
+   "popup_option_size_tooltip": {
+      "message": "පහළ සීමාවට වඩා අඩු හෝ ඉහළ සීමාවට වඩා වැඩි ප්‍රමාණයන් සහිත සම්පත් ග්‍රහණය නොකරනු ඇත. ඒකකය KB වේ. සීමාවක් නොමැති සඳහා 0 සකසන්න."
+   },
+   "popup_option_tip": {
+      "message": "උපදෙස් සැකසීම්"
+   },
+   "popup_option_tip_block": {
+      "message": "වසම් අවහිර කරන විට උපදෙස් පෙන්වන්න"
+   },
+   "popup_option_tooltip": {
+      "message": "පහත වසම්වලින් සම්පත් ග්‍රහණය නොකරනු ඇත"
+   },
+   "popup_play_tip": {
+      "message": "සමහර වීඩියෝ ධාවනය නොකරන්නේ නම් ග්‍රහණය නොකළ හැකිය."
+   },
+   "popup_record": {
+      "message": "පටිගත කරන්න"
+   },
+   "popup_record_mode": {
+      "message": "පටිගත කිරීමේ ප්‍රකාරය"
+   },
+   "popup_record_mode_default": {
+      "message": "පෙරනිමි ප්‍රකාරය ලෙස සකසන්න"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "මෙම වෙබ් අඩවියේ ඊළඟ වරට වීඩියෝ පටිගත කරන විට, මෙහි තෝරාගත් ප්‍රකාරය පෙරනිමි ලෙස භාවිතා කරනු ඇත."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "කරුණාකර පටිගත කිරීමේ ප්‍රකාරය තෝරන්න"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (බෆර් ප්‍රකාරය)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "ධාවකයේ බෆරය පටිගත කරයි. එහි වාසිය නම් ධාවනය වේගවත් කිරීම සහ බෆර් කොටස් මඟ හැරීම මගින් පටිගත කිරීමේ ක්‍රියාවලිය වේගවත් කළ හැකි වීමයි. අවාසිය නම් දුර්වල ගැළපීම සහ විශේෂ ව්‍යුහයන් සහිත මාධ්‍ය ප්‍රවාහ හොඳින් හැසිරවීමට නොහැකි වීමයි."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (තිර පටිගත කිරීමේ ප්‍රකාරය)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "ධාවකයේ තිරය සහ ශබ්දය පටිගත කරයි. MSE වලට වඩා හොඳ ගැළපීමක් ඇත, නමුත් අවාසිය නම් ධාවනය වේගවත් කිරීම හෝ බෆර් කොටස් මඟ හැරීම මගින් පටිගත කිරීමේ ක්‍රියාවලිය වේගවත් කළ නොහැකි වීමයි. සජීවී ප්‍රවාහ සහ MSE භාවිතයෙන් පටිගත කළ නොහැකි වීඩියෝ සඳහා නිර්දේශ කරනු ලැබේ."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "ප්‍රකාරය මාරු කරන්න"
+   },
+   "popup_record_no_media_tips": {
+      "message": "පටිගත කළ හැකි වීඩියෝවක් සොයා ගත නොහැකි විය. වීඩියෝව පවතින්නේ නම් සහ ධාවනය කළ හැකි නම්, වීඩියෝව නිශ්ශබ්ද කර ඇත්දැයි පරීක්ෂා කර ශබ්දය සක්‍රිය කරන්න!"
+   },
+   "popup_record_start": {
+      "message": "පටිගත කිරීම ආරම්භ කරන්න"
+   }
+}

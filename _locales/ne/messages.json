@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "वेब भिडियोहरू, HLS स्ट्रिमहरू र प्रत्यक्ष सामग्री क्याप्चर र डाउनलोड गर्नुहोस्।"
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS र स्ट्रिमिङ भिडियो डाउनलोडर"
+   },
+   "modal_record": {
+      "message": "रेकर्ड गर्नुहोस्"
+   },
+   "modal_record_end": {
+      "message": "अन्त्य"
+   },
+   "modal_record_start": {
+      "message": "सुरु गर्नुहोस्"
+   },
+   "popup_disable": {
+      "message": "माफ गर्नुहोस्, हामी यस पृष्ठबाट भिडियो डाउनलोड गर्न सक्दैनौं।"
+   },
+   "popup_disable_detail": {
+      "message": "थप जान्नुहोस्"
+   },
+   "popup_home": {
+      "message": "घर"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "कुनै उपलब्ध भिडियो फेला परेन!"
+   },
+   "popup_inject_capture_off": {
+      "message": "सामग्री आधारित क्याप्चर यस साइटको लागि सक्रिय छ"
+   },
+   "popup_inject_capture_on": {
+      "message": "यस साइटको लागि सामग्री आधारित क्याप्चर सक्रिय गर्नुहोस्"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "केही विशेष m3u8 प्लेलिस्ट प्रकारहरू स्वचालित रूपमा पहिचान नहुन सक्छन्! यो विकल्प सक्रिय गर्नाले पृष्ठ सामग्रीबाट पहिचान गर्न अनुमति दिन्छ (यदि उपलब्ध छ)। नोट: यदि यो विकल्पले काम गर्दैन भने, थप प्रणाली स्रोतहरू प्रयोग गर्नबाट बच्न यसलाई बन्द गर्नुहोस्!"
+   },
+   "popup_item_block": {
+      "message": "यस डोमेनबाट सबै स्रोतहरू फिल्टर गर्नुहोस्"
+   },
+   "popup_item_block_error": {
+      "message": "तपाईं केवल ३० डोमेनहरू सम्म ब्लक गर्न सक्नुहुन्छ!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "पुष्टि गर्नुहोस्"
+   },
+   "popup_item_block_modal_content": {
+      "message": "के तपाईं यस डोमेनबाट सबै स्रोतहरू ब्लक गर्न चाहनुहुन्छ? ब्लक गरेपछि, तपाईं सेटिङहरूमा यो विकल्प व्यवस्थापन गर्न सक्नुहुन्छ।"
+   },
+   "popup_item_block_modal_title": {
+      "message": "डोमेन ब्लक गर्नुहोस्"
+   },
+   "popup_item_block_success": {
+      "message": "डोमेन सफलतापूर्वक ब्लक गरियो!"
+   },
+   "popup_item_copy": {
+      "message": "लिङ्क कपी गर्नुहोस्"
+   },
+   "popup_item_copy_error": {
+      "message": "कपी गर्न असफल!"
+   },
+   "popup_item_copy_success": {
+      "message": "सफलतापूर्वक कपी गरियो!"
+   },
+   "popup_item_download": {
+      "message": "डाउनलोड गर्नुहोस्"
+   },
+   "popup_item_play": {
+      "message": "पूर्वावलोकन प्ले गर्नुहोस्"
+   },
+   "popup_no_resource": {
+      "message": "कुनै स्रोत छैन"
+   },
+   "popup_no_resource_bottom": {
+      "message": "यदि तपाईंको लक्षित मिडिया सूचीमा छैन वा तपाईं यसलाई डाउनलोड गर्न सक्नुहुन्न भने, तपाईं निम्न समाधानहरू प्रयास गर्न सक्नुहुन्छ।"
+   },
+   "popup_no_resource_lead": {
+      "message": "केही भिडियोहरूलाई पहिचान हुनु अघि प्ले गर्न सुरु गर्न आवश्यक हुन सक्छ। यदि प्ले सुरु गरेपछि भिडियो अझै पनि क्याप्चर भएको छैन भने, रेकर्डिङ प्रयास गर्नुहोस्।"
+   },
+   "popup_option": {
+      "message": "सेटिङहरू"
+   },
+   "popup_option_block": {
+      "message": "डोमेन ब्लक गर्नुहोस्"
+   },
+   "popup_option_block_empty": {
+      "message": "कुनै ब्लक गरिएको डोमेन छैन"
+   },
+   "popup_option_setup_success": {
+      "message": "सेटिङहरू सफलतापूर्वक बचत गरियो!"
+   },
+   "popup_option_size": {
+      "message": "साइज फिल्टर"
+   },
+   "popup_option_size_max": {
+      "message": "माथिल्लो सीमा"
+   },
+   "popup_option_size_min": {
+      "message": "तल्लो सीमा"
+   },
+   "popup_option_size_tooltip": {
+      "message": "तल्लो सीमा भन्दा कम वा माथिल्लो सीमा भन्दा बढी साइज भएका स्रोतहरू क्याप्चर गरिने छैन। एकाइ KB हो। कुनै सीमा नराख्न ० राख्नुहोस्।"
+   },
+   "popup_option_tip": {
+      "message": "सुझाव सेटिङहरू"
+   },
+   "popup_option_tip_block": {
+      "message": "डोमेनहरू ब्लक गर्दा सुझाव देखाउनुहोस्"
+   },
+   "popup_option_tooltip": {
+      "message": "निम्न डोमेनहरूका स्रोतहरू क्याप्चर गरिने छैन"
+   },
+   "popup_play_tip": {
+      "message": "केही भिडियोहरू प्ले नगरेमा क्याप्चर नहुन सक्छन्।"
+   },
+   "popup_record": {
+      "message": "रेकर्ड गर्नुहोस्"
+   },
+   "popup_record_mode": {
+      "message": "रेकर्डिङ मोड"
+   },
+   "popup_record_mode_default": {
+      "message": "पूर्वनिर्धारित मोडको रूपमा सेट गर्नुहोस्"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "यस वेब साइटमा अर्को पटक भिडियोहरू रेकर्ड गर्दा, यहाँ चयन गरिएको मोड पूर्वनिर्धारितको रूपमा प्रयोग गरिनेछ।"
+   },
+   "popup_record_mode_error_tips": {
+      "message": "कृपया रेकर्डिङ मोड चयन गर्नुहोस्"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (बफर मोड)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "प्लेयरको बफर रेकर्ड गर्छ। यसको फाइदा यो हो कि यसले प्लेब्याक छिटो गरेर र बफर खण्डहरू छोडेर रेकर्डिङ प्रक्रियालाई छिटो बनाउन सक्छ। नोक्सान भनेको कमजोर अनुकूलता हो र विशेष संरचना भएका मिडिया स्ट्रिमहरूलाई राम्रोसँग ह्यान्डल गर्न नसक्नु हो।"
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (स्क्रिन रेकर्डिङ मोड)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "प्लेयरको स्क्रिन र आवाज रेकर्ड गर्छ। MSE भन्दा राम्रो अनुकूलता छ, तर नोक्सान यो हो कि यसले प्लेब्याक छिटो गरेर वा बफर खण्डहरू छोडेर रेकर्डिङ प्रक्रियालाई छिटो बनाउन सक्दैन। प्रत्यक्ष स्ट्रिमहरू र MSE प्रयोग गरेर रेकर्ड गर्न नसकिने भिडियोहरूको लागि सिफारिस गरिन्छ।"
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "मोड स्विच गर्नुहोस्"
+   },
+   "popup_record_no_media_tips": {
+      "message": "रेकर्ड गर्न मिल्ने भिडियो फेला परेन। यदि भिडियो अवस्थित छ र प्ले गर्न सकिन्छ भने, भिडियो म्यूट छ कि छैन जाँच गर्नुहोस् र आवाज खोल्नुहोस्!"
+   },
+   "popup_record_start": {
+      "message": "रेकर्डिङ सुरु गर्नुहोस्"
+   }
+}

@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "ওয়েব ভিডিও, HLS স্ট্রিম এবং লাইভ কন্টেন্ট ক্যাপচার ও ডাউনলোড করুন।"
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS ও স্ট্রিমিং ভিডিও ডাউনলোডার"
+   },
+   "modal_record": {
+      "message": "রেকর্ড"
+   },
+   "modal_record_end": {
+      "message": "শেষ"
+   },
+   "modal_record_start": {
+      "message": "শুরু"
+   },
+   "popup_disable": {
+      "message": "দুঃখিত, আমরা এই পৃষ্ঠা থেকে ভিডিও ডাউনলোড করতে পারছি না।"
+   },
+   "popup_disable_detail": {
+      "message": "আরও জানুন"
+   },
+   "popup_home": {
+      "message": "হোম"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "কোনো উপলব্ধ ভিডিও পাওয়া যায়নি!"
+   },
+   "popup_inject_capture_off": {
+      "message": "এই সাইটের জন্য কন্টেন্ট-ভিত্তিক ক্যাপচার সক্রিয় করা হয়েছে"
+   },
+   "popup_inject_capture_on": {
+      "message": "এই সাইটের জন্য কন্টেন্ট-ভিত্তিক ক্যাপচার সক্রিয় করুন"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "কিছু বিশেষ ধরনের m3u8 প্লেলিস্ট স্বয়ংক্রিয়ভাবে সনাক্ত নাও হতে পারে! এই অপশনটি সক্রিয় করলে পৃষ্ঠার কন্টেন্ট থেকে সনাক্তকরণ সম্ভব হয় (যদি উপলব্ধ থাকে)। নোট: যদি এই অপশনটি কাজ না করে, তাহলে আরও সিস্টেম রিসোর্স খরচ এড়াতে এটি বন্ধ করুন!"
+   },
+   "popup_item_block": {
+      "message": "এই ডোমেইন থেকে সব রিসোর্স ফিল্টার করুন"
+   },
+   "popup_item_block_error": {
+      "message": "আপনি সর্বোচ্চ ৩০টি ডোমেইন ব্লক করতে পারেন!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "নিশ্চিত করুন"
+   },
+   "popup_item_block_modal_content": {
+      "message": "আপনি কি নিশ্চিত যে এই ডোমেইন থেকে সব রিসোর্স ব্লক করতে চান? ব্লক করার পর, আপনি সেটিংসে এই অপশনটি পরিচালনা করতে পারবেন।"
+   },
+   "popup_item_block_modal_title": {
+      "message": "ডোমেইন ব্লক করুন"
+   },
+   "popup_item_block_success": {
+      "message": "ডোমেইন সফলভাবে ব্লক করা হয়েছে!"
+   },
+   "popup_item_copy": {
+      "message": "লিংক কপি করুন"
+   },
+   "popup_item_copy_error": {
+      "message": "কপি ব্যর্থ হয়েছে!"
+   },
+   "popup_item_copy_success": {
+      "message": "সফলভাবে কপি হয়েছে!"
+   },
+   "popup_item_download": {
+      "message": "ডাউনলোড"
+   },
+   "popup_item_play": {
+      "message": "প্রিভিউ প্লে করুন"
+   },
+   "popup_no_resource": {
+      "message": "কোনো রিসোর্স নেই"
+   },
+   "popup_no_resource_bottom": {
+      "message": "যদি আপনার টার্গেট মিডিয়া তালিকাভুক্ত না থাকে বা ডাউনলোড ব্যর্থ হয়, তাহলে আপনি নিম্নলিখিত সমাধানগুলি চেষ্টা করতে পারেন।"
+   },
+   "popup_no_resource_lead": {
+      "message": "কিছু ভিডিও সনাক্ত হওয়ার আগে প্লে করা শুরু করতে হতে পারে। প্লেব্যাক শুরু হওয়ার পরেও যদি ভিডিও ক্যাপচার না হয়, তাহলে রেকর্ড করার চেষ্টা করুন।"
+   },
+   "popup_option": {
+      "message": "সেটিংস"
+   },
+   "popup_option_block": {
+      "message": "ডোমেইন ব্লক করুন"
+   },
+   "popup_option_block_empty": {
+      "message": "কোনো ব্লক করা ডোমেইন নেই"
+   },
+   "popup_option_setup_success": {
+      "message": "সেটিংস সফলভাবে সেভ হয়েছে!"
+   },
+   "popup_option_size": {
+      "message": "সাইজ ফিল্টার"
+   },
+   "popup_option_size_max": {
+      "message": "উচ্চ সীমা"
+   },
+   "popup_option_size_min": {
+      "message": "নিম্ন সীমা"
+   },
+   "popup_option_size_tooltip": {
+      "message": "নিম্ন সীমার নিচে বা উচ্চ সীমার উপরে সাইজের রিসোর্সগুলি ক্যাপচার হবে না। একক হল KB। কোনো সীমা না রাখতে ০ সেট করুন।"
+   },
+   "popup_option_tip": {
+      "message": "টিপ সেটিংস"
+   },
+   "popup_option_tip_block": {
+      "message": "ডোমেইন ব্লক করার সময় টিপ দেখান"
+   },
+   "popup_option_tooltip": {
+      "message": "নিম্নলিখিত ডোমেইনগুলি থেকে রিসোর্স ক্যাপচার হবে না"
+   },
+   "popup_play_tip": {
+      "message": "কিছু ভিডিও প্লে না করলে ক্যাপচার নাও হতে পারে।"
+   },
+   "popup_record": {
+      "message": "রেকর্ড"
+   },
+   "popup_record_mode": {
+      "message": "রেকর্ডিং মোড"
+   },
+   "popup_record_mode_default": {
+      "message": "ডিফল্ট মোড হিসেবে সেট করুন"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "পরবর্তী বার এই ওয়েবসাইটে ভিডিও রেকর্ড করার সময়, উপরে নির্বাচিত মোডটি ডিফল্ট হিসেবে ব্যবহৃত হবে।"
+   },
+   "popup_record_mode_error_tips": {
+      "message": "অনুগ্রহ করে একটি রেকর্ডিং মোড নির্বাচন করুন"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (বাফার মোড)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "প্লেয়ারের বাফার রেকর্ড করে। এর সুবিধা হল আপনি প্লেব্যাক দ্রুত করে এবং বাফার সেগমেন্ট স্কিপ করে রেকর্ডিং প্রক্রিয়া দ্রুত করতে পারেন। এর অসুবিধা হল দুর্বল সামঞ্জস্য, এবং এটি বিশেষ কাঠামোর মিডিয়া স্ট্রিম সঠিকভাবে হ্যান্ডেল নাও করতে পারে।"
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (স্ক্রিন রেকর্ডিং মোড)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "প্লেয়ারের স্ক্রিন এবং সাউন্ড রেকর্ড করে। MSE এর চেয়ে ভাল সামঞ্জস্য রয়েছে, কিন্তু এর অসুবিধা হল আপনি প্লেব্যাক দ্রুত করে বা বাফার সেগমেন্ট স্কিপ করে রেকর্ডিং প্রক্রিয়া দ্রুত করতে পারবেন না। লাইভ স্ট্রিম এবং যেসব ভিডিও MSE দিয়ে রেকর্ড করা যায় না তার জন্য এটি সুপারিশ করা হয়।"
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "মোড পরিবর্তন করুন"
+   },
+   "popup_record_no_media_tips": {
+      "message": "কোনো রেকর্ডযোগ্য ভিডিও সনাক্ত করা যায়নি। যদি ভিডিও বিদ্যমান থাকে এবং প্লে করা যায়, তাহলে দেখুন ভিডিও মিউট করা আছে কিনা এবং আনমিউট করুন!"
+   },
+   "popup_record_start": {
+      "message": "রেকর্ডিং শুরু করুন"
+   }
+}

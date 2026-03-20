@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "ចាប់យក និងទាញយកវីដេអូគេហទំព័រ ស្ទ្រីម HLS និងមាតិកាផ្ទាល់។"
+   },
+   "manifest_name": {
+      "message": "CatVid - កម្មវិធីទាញយកវីដេអូ HLS និងស្ទ្រីមម៉ីង"
+   },
+   "modal_record": {
+      "message": "ថត"
+   },
+   "modal_record_end": {
+      "message": "បញ្ចប់"
+   },
+   "modal_record_start": {
+      "message": "ចាប់ផ្តើម"
+   },
+   "popup_disable": {
+      "message": "សូមអភ័យទោស យើងមិនអាចទាញយកវីដេអូពីទំព័រនេះបានទេ។"
+   },
+   "popup_disable_detail": {
+      "message": "ស្វែងយល់បន្ថែម"
+   },
+   "popup_home": {
+      "message": "ទំព័រដើម"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "រកមិនឃើញវីដេអូដែលអាចប្រើបាន!"
+   },
+   "popup_inject_capture_off": {
+      "message": "ការចាប់យកដោយផ្អែកលើមាតិកាត្រូវបានបើកសម្រាប់គេហទំព័រនេះ"
+   },
+   "popup_inject_capture_on": {
+      "message": "បើកការចាប់យកដោយផ្អែកលើមាតិកាសម្រាប់គេហទំព័រនេះ"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "ប្រភេទបញ្ជីចាក់ m3u8 ពិសេសមួយចំនួនអាចនឹងមិនត្រូវបានស្គាល់ដោយស្វ័យប្រវត្តិ! ការបើកជម្រើសនេះអនុញ្ញាតឱ្យស្គាល់ពីមាតិកាទំព័រ (ប្រសិនបើមាន)។ ចំណាំ៖ ប្រសិនបើជម្រើសនេះមិនដំណើរការទេ សូមបិទវាដើម្បីជៀសវាងការប្រើប្រាស់ធនធានប្រព័ន្ធបន្ថែម!"
+   },
+   "popup_item_block": {
+      "message": "ត្រងធនធានទាំងអស់ពីដែននេះ"
+   },
+   "popup_item_block_error": {
+      "message": "អ្នកអាចរារាំងបានតែដែនចំនួន ៣០ ប៉ុណ្ណោះ!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "បញ្ជាក់"
+   },
+   "popup_item_block_modal_content": {
+      "message": "តើអ្នកប្រាកដថាចង់រារាំងធនធានទាំងអស់ពីដែននេះមែនទេ? បន្ទាប់ពីរារាំង អ្នកអាចគ្រប់គ្រងជម្រើសនេះនៅក្នុងការកំណត់។"
+   },
+   "popup_item_block_modal_title": {
+      "message": "រារាំងដែន"
+   },
+   "popup_item_block_success": {
+      "message": "ដែនត្រូវបានរារាំងដោយជោគជ័យ!"
+   },
+   "popup_item_copy": {
+      "message": "ចម្លងតំណ"
+   },
+   "popup_item_copy_error": {
+      "message": "ការចម្លងបរាជ័យ!"
+   },
+   "popup_item_copy_success": {
+      "message": "ចម្លងដោយជោគជ័យ!"
+   },
+   "popup_item_download": {
+      "message": "ទាញយក"
+   },
+   "popup_item_play": {
+      "message": "ចាក់មើលជាមុន"
+   },
+   "popup_no_resource": {
+      "message": "គ្មានធនធាន"
+   },
+   "popup_no_resource_bottom": {
+      "message": "ប្រសិនបើមេឌៀគោលដៅរបស់អ្នកមិនមានក្នុងបញ្ជី ឬអ្នកមិនអាចទាញយកវាបាន អ្នកអាចសាកល្បងដំណោះស្រាយខាងក្រោម។"
+   },
+   "popup_no_resource_lead": {
+      "message": "វីដេអូមួយចំនួនអាចត្រូវការចាប់ផ្តើមចាក់មុនពេលដែលពួកវាអាចត្រូវបានស្គាល់។ ប្រសិនបើវីដេអូនៅតែមិនត្រូវបានចាប់យកបន្ទាប់ពីចាប់ផ្តើមចាក់ សូមសាកល្បងថត។"
+   },
+   "popup_option": {
+      "message": "ការកំណត់"
+   },
+   "popup_option_block": {
+      "message": "រារាំងដែន"
+   },
+   "popup_option_block_empty": {
+      "message": "គ្មានដែនដែលត្រូវបានរារាំង"
+   },
+   "popup_option_setup_success": {
+      "message": "ការកំណត់ត្រូវបានរក្សាទុកដោយជោគជ័យ!"
+   },
+   "popup_option_size": {
+      "message": "តម្រងទំហំ"
+   },
+   "popup_option_size_max": {
+      "message": "ដែនកំណត់ខាងលើ"
+   },
+   "popup_option_size_min": {
+      "message": "ដែនកំណត់ខាងក្រោម"
+   },
+   "popup_option_size_tooltip": {
+      "message": "ធនធានដែលមានទំហំក្រោមដែនកំណត់ខាងក្រោម ឬលើសដែនកំណត់ខាងលើនឹងមិនត្រូវបានចាប់យកទេ។ ឯកតាគឺ KB។ កំណត់ 0 សម្រាប់គ្មានដែនកំណត់។"
+   },
+   "popup_option_tip": {
+      "message": "ការកំណត់ដំបូន្មាន"
+   },
+   "popup_option_tip_block": {
+      "message": "បង្ហាញដំបូន្មាននៅពេលរារាំងដែន"
+   },
+   "popup_option_tooltip": {
+      "message": "ធនធានពីដែនខាងក្រោមនឹងមិនត្រូវបានចាប់យកទេ"
+   },
+   "popup_play_tip": {
+      "message": "វីដេអូមួយចំនួនអាចនឹងមិនត្រូវបានចាប់យកប្រសិនបើពួកវាមិនត្រូវបានចាក់។"
+   },
+   "popup_record": {
+      "message": "ថត"
+   },
+   "popup_record_mode": {
+      "message": "របៀបថត"
+   },
+   "popup_record_mode_default": {
+      "message": "កំណត់ជារបៀបលំនាំដើម"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "នៅពេលបន្ទាប់ដែលអ្នកថតវីដេអូនៅលើគេហទំព័រនេះ របៀបដែលបានជ្រើសរើសនៅទីនេះនឹងត្រូវបានប្រើជាលំនាំដើម។"
+   },
+   "popup_record_mode_error_tips": {
+      "message": "សូមជ្រើសរើសរបៀបថត"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (របៀប Buffer)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "ថត buffer របស់កម្មវិធីចាក់។ អត្ថប្រយោជន៍របស់វាគឺអាចបង្កើនល្បឿនដំណើរការថតដោយការបង្កើនល្បឿនការចាក់ និងរំលងផ្នែក buffer។ គុណវិបត្តិគឺភាពឆបគ្នាមិនល្អ និងអាចនឹងមិនគ្រប់គ្រងស្ទ្រីមមេឌៀដែលមានរចនាសម្ព័ន្ធពិសេសបានល្អ។"
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (របៀបថតអេក្រង់)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "ថតអេក្រង់ និងសំឡេងរបស់កម្មវិធីចាក់។ មានភាពឆបគ្នាល្អជាង MSE ប៉ុន្តែគុណវិបត្តិគឺមិនអាចបង្កើនល្បឿនដំណើរការថតដោយការបង្កើនល្បឿនការចាក់ ឬរំលងផ្នែក buffer។ វាត្រូវបានណែនាំសម្រាប់ស្ទ្រីមផ្ទាល់ និងវីដេអូដែលមិនអាចថតបានដោយប្រើ MSE។"
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "ប្តូររបៀប"
+   },
+   "popup_record_no_media_tips": {
+      "message": "រកមិនឃើញវីដេអូដែលអាចថតបាន។ ប្រសិនបើវីដេអូមាន និងអាចចាក់បាន សូមពិនិត្យមើលថាតើវីដេអូត្រូវបានបិទសំឡេង ហើយបើកសំឡេង!"
+   },
+   "popup_record_start": {
+      "message": "ចាប់ផ្តើមថត"
+   }
+}

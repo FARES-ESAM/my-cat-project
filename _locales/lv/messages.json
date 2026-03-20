@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "Tveriet un lejupielādējiet tīmekļa video, HLS straumes un tiešraides saturu."
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS un straumēšanas video lejupielādētājs"
+   },
+   "modal_record": {
+      "message": "Ierakstīt"
+   },
+   "modal_record_end": {
+      "message": "Beigt"
+   },
+   "modal_record_start": {
+      "message": "Sākt"
+   },
+   "popup_disable": {
+      "message": "Atvainojiet, mēs nevaram lejupielādēt video no šīs lapas."
+   },
+   "popup_disable_detail": {
+      "message": "Uzzināt vairāk"
+   },
+   "popup_home": {
+      "message": "Sākums"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "Nav atrasts neviens pieejams video!"
+   },
+   "popup_inject_capture_off": {
+      "message": "Uz saturu balstīta tveršana ir iespējota šai vietnei"
+   },
+   "popup_inject_capture_on": {
+      "message": "Iespējot uz saturu balstītu tveršanu šai vietnei"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "Daži īpaši m3u8 atskaņošanas sarakstu veidi var netikt automātiski atklāti! Šīs opcijas iespējošana ļauj atklāšanu no lapas satura (ja pieejams). Piezīme: Ja šī opcija nedarbojas, izslēdziet to, lai izvairītos no lielāka sistēmas resursu patēriņa!"
+   },
+   "popup_item_block": {
+      "message": "Filtrēt visus resursus no šī domēna"
+   },
+   "popup_item_block_error": {
+      "message": "Jūs varat bloķēt tikai līdz 30 domēniem!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "Apstiprināt"
+   },
+   "popup_item_block_modal_content": {
+      "message": "Vai tiešām vēlaties bloķēt visus resursus no šī domēna? Pēc bloķēšanas jūs varēsiet pārvaldīt šo opciju iestatījumos."
+   },
+   "popup_item_block_modal_title": {
+      "message": "Bloķēt domēnu"
+   },
+   "popup_item_block_success": {
+      "message": "Domēns veiksmīgi nobloķēts!"
+   },
+   "popup_item_copy": {
+      "message": "Kopēt saiti"
+   },
+   "popup_item_copy_error": {
+      "message": "Kopēšana neizdevās!"
+   },
+   "popup_item_copy_success": {
+      "message": "Veiksmīgi nokopēts!"
+   },
+   "popup_item_download": {
+      "message": "Lejupielādēt"
+   },
+   "popup_item_play": {
+      "message": "Atskaņot priekšskatījumu"
+   },
+   "popup_no_resource": {
+      "message": "Nav resursu"
+   },
+   "popup_no_resource_bottom": {
+      "message": "Ja jūsu mērķa medijs nav uzskaitīts vai neizdevās lejupielādēt, varat izmēģināt šādus risinājumus."
+   },
+   "popup_no_resource_lead": {
+      "message": "Dažiem video var būt nepieciešams sākt atskaņošanu, pirms tos var atklāt. Ja video joprojām netiek tverts pēc atskaņošanas sākuma, mēģiniet ierakstīt."
+   },
+   "popup_option": {
+      "message": "Iestatījumi"
+   },
+   "popup_option_block": {
+      "message": "Bloķēt domēnu"
+   },
+   "popup_option_block_empty": {
+      "message": "Nav nobloķētu domēnu"
+   },
+   "popup_option_setup_success": {
+      "message": "Iestatījumi veiksmīgi saglabāti!"
+   },
+   "popup_option_size": {
+      "message": "Izmēra filtrs"
+   },
+   "popup_option_size_max": {
+      "message": "Augšējā robeža"
+   },
+   "popup_option_size_min": {
+      "message": "Apakšējā robeža"
+   },
+   "popup_option_size_tooltip": {
+      "message": "Resursi ar izmēriem zem apakšējās robežas vai virs augšējās robežas netiks tverti. Mērvienība ir KB. Iestatiet 0, lai nebūtu ierobežojuma."
+   },
+   "popup_option_tip": {
+      "message": "Padomu iestatījumi"
+   },
+   "popup_option_tip_block": {
+      "message": "Rādīt padomu, bloķējot domēnus"
+   },
+   "popup_option_tooltip": {
+      "message": "Resursi no šiem domēniem netiks tverti"
+   },
+   "popup_play_tip": {
+      "message": "Daži video var netikt tverti, ja netiek atskaņoti."
+   },
+   "popup_record": {
+      "message": "Ierakstīt"
+   },
+   "popup_record_mode": {
+      "message": "Ierakstīšanas režīms"
+   },
+   "popup_record_mode_default": {
+      "message": "Iestatīt kā noklusējuma režīmu"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "Nākamreiz ierakstot video šajā vietnē, augstāk izvēlētais režīms tiks izmantots pēc noklusējuma."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "Lūdzu, izvēlieties ierakstīšanas režīmu"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (bufera režīms)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "Ieraksta atskaņotāja buferi. Tā priekšrocība ir tā, ka jūs varat paātrināt ierakstīšanas procesu, paātrinot atskaņošanu un izlaižot bufera segmentus. Tā trūkums ir sliktāka saderība, un tas var nepareizi apstrādāt mediju straumes ar īpašām struktūrām."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (ekrāna ierakstīšanas režīms)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "Ieraksta atskaņotāja ekrānu un skaņu. Tam ir labāka saderība nekā MSE, bet tā trūkums ir tāds, ka jūs nevarat paātrināt ierakstīšanas procesu, paātrinot atskaņošanu vai izlaižot bufera segmentus. Ieteicams tiešraidēm un video, ko nevar ierakstīt, izmantojot MSE."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "Pārslēgt režīmu"
+   },
+   "popup_record_no_media_tips": {
+      "message": "Nav atklāts neviens ierakstāms video. Ja video eksistē un ir atskaņojams, pārbaudiet, vai video nav izslēgts, un ieslēdziet skaņu!"
+   },
+   "popup_record_start": {
+      "message": "Sākt ierakstīšanu"
+   }
+}

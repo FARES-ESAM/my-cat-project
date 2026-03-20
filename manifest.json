@@ -1,0 +1,111 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_manifest_name__",
+  "short_name": "CatVid",
+  "version": "1.0.2",
+  "description": "__MSG_manifest_description__",
+  "default_locale": "en",
+  "homepage_url": "https://gv45.com/",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{f3d8e2a1-6b4c-4f9a-b5d7-8e1c3a9f0b2d}",
+      "strict_min_version": "109.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ],
+        "optional": []
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "120.0"
+    }
+  },
+  "icons": {
+    "16": "img/icon-16.png",
+    "48": "img/icon-48.png",
+    "128": "img/icon-128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "img/icon-16.png",
+      "48": "img/icon-48.png",
+      "128": "img/icon-128.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "__MSG_manifest_browser_action__"
+  },
+  "background": {
+    "scripts": [
+      "js/options.js",
+      "service-worker.js"
+    ]
+  },
+  "permissions": [
+    "tabs",
+    "webRequest",
+    "storage",
+    "declarativeNetRequest",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://gv45.com/router.html*"
+      ],
+      "js": [
+        "js/router.js"
+      ],
+      "run_at": "document_end",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "*://gv45.com/m3u8downloader*",
+        "*://gv45.com/*/m3u8downloader*",
+        "*://gv45.com/videodownloader*",
+        "*://gv45.com/*/videodownloader*",
+        "*://gv45.com/bufferrecorder*",
+        "*://gv45.com/*/bufferrecorder*"
+      ],
+      "js": [
+        "js/content.js"
+      ],
+      "run_at": "document_end",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "exclude_matches": [
+        "*://gv45.com/*",
+        "https://*.doubleclick.net/*",
+        "https://www.google.com/recaptcha/*"
+      ],
+      "js": [
+        "js/injection.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "resources": [
+        "js/hook.js",
+        "js/mediabunny.js",
+        "js/language-support.js",
+        "css/rtl-support.css",
+        "img/recording.svg"
+      ]
+    }
+  ]
+}

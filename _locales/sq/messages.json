@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "Kapni dhe shkarkoni video të uebit, rrjedha HLS dhe përmbajtje të drejtpërdrejtë."
+   },
+   "manifest_name": {
+      "message": "CatVid - Shkarkues Videosh HLS dhe Streaming"
+   },
+   "modal_record": {
+      "message": "Regjistro"
+   },
+   "modal_record_end": {
+      "message": "Fund"
+   },
+   "modal_record_start": {
+      "message": "Fillo"
+   },
+   "popup_disable": {
+      "message": "Na vjen keq, nuk mund të shkarkojmë video nga kjo faqe."
+   },
+   "popup_disable_detail": {
+      "message": "Mëso më shumë"
+   },
+   "popup_home": {
+      "message": "Shtëpi"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "Nuk u gjet asnjë video i disponueshëm!"
+   },
+   "popup_inject_capture_off": {
+      "message": "Kapja e bazuar në përmbajtje është e aktivizuar për këtë sajt"
+   },
+   "popup_inject_capture_on": {
+      "message": "Aktivizo kapjen e bazuar në përmbajtje për këtë sajt"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "Disa lloje të veçanta të listave të luajtjes m3u8 mund të mos njihen automatikisht! Aktivizimi i kësaj opsioni lejon njohjen nga përmbajtja e faqes (nëse është e disponueshme). Shënim: Nëse kjo opsion nuk funksionon, fikeni për të shmangur përdorimin e më shumë burimeve të sistemit!"
+   },
+   "popup_item_block": {
+      "message": "Filtro të gjitha burimet nga ky domain"
+   },
+   "popup_item_block_error": {
+      "message": "Mund të bllokoni vetëm deri në 30 domaine!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "Konfirmo"
+   },
+   "popup_item_block_modal_content": {
+      "message": "Jeni të sigurt që doni të bllokoni të gjitha burimet nga ky domain? Pas bllokimit, mund ta menaxhoni këtë opsion në cilësimet."
+   },
+   "popup_item_block_modal_title": {
+      "message": "Blloko Domain"
+   },
+   "popup_item_block_success": {
+      "message": "Domaini u bllokua me sukses!"
+   },
+   "popup_item_copy": {
+      "message": "Kopjo Lidhjen"
+   },
+   "popup_item_copy_error": {
+      "message": "Kopjimi dështoi!"
+   },
+   "popup_item_copy_success": {
+      "message": "U kopjua me sukses!"
+   },
+   "popup_item_download": {
+      "message": "Shkarko"
+   },
+   "popup_item_play": {
+      "message": "Luaj Pamjen e Parë"
+   },
+   "popup_no_resource": {
+      "message": "Asnjë burim"
+   },
+   "popup_no_resource_bottom": {
+      "message": "Nëse media juaj e synuar nuk është e listuar ose nuk mund ta shkarkoni, mund të provoni zgjidhjet e mëposhtme."
+   },
+   "popup_no_resource_lead": {
+      "message": "Disa video mund të kërkojnë të fillojnë të luhen para se të mund të njihen. Nëse videoja ende nuk është kapur pas fillimit të luajtjes, provoni regjistrimin."
+   },
+   "popup_option": {
+      "message": "Cilësimet"
+   },
+   "popup_option_block": {
+      "message": "Blloko Domain"
+   },
+   "popup_option_block_empty": {
+      "message": "Asnjë domain i bllokuar"
+   },
+   "popup_option_setup_success": {
+      "message": "Cilësimet u ruajtën me sukses!"
+   },
+   "popup_option_size": {
+      "message": "Filtri i Madhësisë"
+   },
+   "popup_option_size_max": {
+      "message": "Kufiri i Sipërm"
+   },
+   "popup_option_size_min": {
+      "message": "Kufiri i Poshtëm"
+   },
+   "popup_option_size_tooltip": {
+      "message": "Burimet me madhësi nën kufirin e poshtëm ose mbi kufirin e sipërm nuk do të kapen. Njësia është KB. Vendosni 0 për asnjë kufizim."
+   },
+   "popup_option_tip": {
+      "message": "Cilësimet e Këshillave"
+   },
+   "popup_option_tip_block": {
+      "message": "Trego këshillë kur bllokoni domaine"
+   },
+   "popup_option_tooltip": {
+      "message": "Burimet nga domainat e mëposhtëm nuk do të kapen"
+   },
+   "popup_play_tip": {
+      "message": "Disa video mund të mos kapen nëse nuk luhen."
+   },
+   "popup_record": {
+      "message": "Regjistro"
+   },
+   "popup_record_mode": {
+      "message": "Modaliteti i Regjistrimit"
+   },
+   "popup_record_mode_default": {
+      "message": "Vendos si Modalitet të Paracaktuar"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "Herën tjetër kur regjistroni video në këtë sajt, modaliteti i zgjedhur këtu do të përdoret si i paracaktuar."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "Ju lutemi zgjidhni modalitetin e regjistrimit"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (Modaliteti Buffer)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "Regjistron buffer-in e luajtësit. Avantazhi i tij është që mund të përshpejtojë procesin e regjistrimit duke përshpejtuar luajtjen dhe duke kapërcyer segmentet e buffer-it. Disavantazhi i tij është përputhshmëria më e dobët dhe mund të mos menaxhojë mirë rrjedhat e medias me struktura të veçanta."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (Modaliteti i Regjistrimit të Ekranit)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "Regjistron ekranin dhe zërin e luajtësit. Ka përputhshmëri më të mirë se MSE, por disavantazhi i tij është që nuk mund të përshpejtojë procesin e regjistrimit duke përshpejtuar luajtjen ose duke kapërcyer segmentet e buffer-it. Rekomandohet për rrjedhat e drejtpërdrejta dhe videot që nuk mund të regjistrohen duke përdorur MSE."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "Ndrysho Modalitetin"
+   },
+   "popup_record_no_media_tips": {
+      "message": "Nuk u gjet asnjë video që mund të regjistrohet. Nëse videoja ekziston dhe mund të luhet, kontrolloni nëse videoja është pa zë dhe aktivizoni zërin!"
+   },
+   "popup_record_start": {
+      "message": "Fillo Regjistrimin"
+   }
+}

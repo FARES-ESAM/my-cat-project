@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "Захоплюйте та завантажуйте веб-відео, HLS-потоки та прямі трансляції."
+   },
+   "manifest_name": {
+      "message": "CatVid - Завантажувач HLS та потокового відео"
+   },
+   "modal_record": {
+      "message": "Запис"
+   },
+   "modal_record_end": {
+      "message": "Завершити"
+   },
+   "modal_record_start": {
+      "message": "Почати"
+   },
+   "popup_disable": {
+      "message": "Вибачте, ми не можемо завантажити відео з цієї сторінки."
+   },
+   "popup_disable_detail": {
+      "message": "Дізнатися більше"
+   },
+   "popup_home": {
+      "message": "Головна"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "Доступне відео не знайдено!"
+   },
+   "popup_inject_capture_off": {
+      "message": "Захоплення на основі контенту увімкнено для цього сайту"
+   },
+   "popup_inject_capture_on": {
+      "message": "Увімкнути захоплення на основі контенту для цього сайту"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "Деякі спеціальні типи плейлистів m3u8 можуть не виявлятися автоматично! Увімкнення цієї опції дозволяє виявлення з контенту сторінки (якщо доступно). Примітка: Якщо ця опція не працює, вимкніть її, щоб уникнути споживання більше системних ресурсів!"
+   },
+   "popup_item_block": {
+      "message": "Фільтрувати всі ресурси з цього домену"
+   },
+   "popup_item_block_error": {
+      "message": "Ви можете заблокувати лише до 30 доменів!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "Підтвердити"
+   },
+   "popup_item_block_modal_content": {
+      "message": "Ви впевнені, що хочете заблокувати всі ресурси з цього домену? Після блокування ви можете керувати цією опцією в налаштуваннях."
+   },
+   "popup_item_block_modal_title": {
+      "message": "Заблокувати домен"
+   },
+   "popup_item_block_success": {
+      "message": "Домен успішно заблоковано!"
+   },
+   "popup_item_copy": {
+      "message": "Копіювати посилання"
+   },
+   "popup_item_copy_error": {
+      "message": "Помилка копіювання!"
+   },
+   "popup_item_copy_success": {
+      "message": "Успішно скопійовано!"
+   },
+   "popup_item_download": {
+      "message": "Завантажити"
+   },
+   "popup_item_play": {
+      "message": "Попередній перегляд"
+   },
+   "popup_no_resource": {
+      "message": "Немає ресурсів"
+   },
+   "popup_no_resource_bottom": {
+      "message": "Якщо ваше цільове медіа не вказано в списку або не вдається завантажити, ви можете спробувати наступні рішення."
+   },
+   "popup_no_resource_lead": {
+      "message": "Деякі відео потрібно почати відтворювати, щоб їх можна було виявити. Якщо відео все ще не захоплюється після початку відтворення, спробуйте записати."
+   },
+   "popup_option": {
+      "message": "Налаштування"
+   },
+   "popup_option_block": {
+      "message": "Заблокувати домен"
+   },
+   "popup_option_block_empty": {
+      "message": "Немає заблокованих доменів"
+   },
+   "popup_option_setup_success": {
+      "message": "Налаштування успішно збережено!"
+   },
+   "popup_option_size": {
+      "message": "Фільтр розміру"
+   },
+   "popup_option_size_max": {
+      "message": "Верхня межа"
+   },
+   "popup_option_size_min": {
+      "message": "Нижня межа"
+   },
+   "popup_option_size_tooltip": {
+      "message": "Ресурси з розмірами нижче нижньої межі або вище верхньої межі не будуть захоплені. Одиниця - КБ. Встановіть 0 для відсутності обмежень."
+   },
+   "popup_option_tip": {
+      "message": "Налаштування підказок"
+   },
+   "popup_option_tip_block": {
+      "message": "Показувати підказку при блокуванні доменів"
+   },
+   "popup_option_tooltip": {
+      "message": "Ресурси з наступних доменів не будуть захоплені"
+   },
+   "popup_play_tip": {
+      "message": "Деякі відео можуть не захоплюватися, якщо не відтворюються."
+   },
+   "popup_record": {
+      "message": "Запис"
+   },
+   "popup_record_mode": {
+      "message": "Режим запису"
+   },
+   "popup_record_mode_default": {
+      "message": "Встановити як режим за замовчуванням"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "Наступного разу при записі відео на цьому веб-сайті буде використовуватися режим, вибраний вище, за замовчуванням."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "Будь ласка, виберіть режим запису"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (Буферний режим)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "Записує буфер програвача. Перевага в тому, що ви можете прискорити процес запису, прискоривши відтворення та пропускаючи буферні сегменти. Недолік - гірша сумісність, і може неправильно обробляти медіапотоки зі спеціальними структурами."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (Режим запису екрана)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "Записує екран і звук програвача. Має кращу сумісність, ніж MSE, але недолік у тому, що ви не можете прискорити процес запису, прискоривши відтворення або пропускаючи буферні сегменти. Рекомендується для прямих трансляцій та відео, які не можна записати за допомогою MSE."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "Перемкнути режим"
+   },
+   "popup_record_no_media_tips": {
+      "message": "Не виявлено відео для запису. Якщо відео існує і відтворюється, перевірте, чи відео не вимкнено, і увімкніть звук!"
+   },
+   "popup_record_start": {
+      "message": "Почати запис"
+   }
+}

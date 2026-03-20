@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "Снимајте и преузимајте веб видео записе, HLS токове и садржај уживо."
+   },
+   "manifest_name": {
+      "message": "CatVid - HLS и стриминг видео преузимач"
+   },
+   "modal_record": {
+      "message": "Снимај"
+   },
+   "modal_record_end": {
+      "message": "Крај"
+   },
+   "modal_record_start": {
+      "message": "Почни"
+   },
+   "popup_disable": {
+      "message": "Жао нам је, не можемо да преузмемо видео са ове странице."
+   },
+   "popup_disable_detail": {
+      "message": "Сазнај више"
+   },
+   "popup_home": {
+      "message": "Почетна"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "Није пронађен доступан видео!"
+   },
+   "popup_inject_capture_off": {
+      "message": "Снимање засновано на садржају је укључено за овај сајт"
+   },
+   "popup_inject_capture_on": {
+      "message": "Укључи снимање засновано на садржају за овај сајт"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "Неки специјални типови m3u8 плејлиста можда неће бити аутоматски препознати! Укључивање ове опције омогућава препознавање из садржаја странице (ако је доступно). Напомена: Ако ова опција не ради, искључите је да избегнете коришћење више системских ресурса!"
+   },
+   "popup_item_block": {
+      "message": "Филтрирај све ресурсе са овог домена"
+   },
+   "popup_item_block_error": {
+      "message": "Можете блокирати само до 30 домена!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "Потврди"
+   },
+   "popup_item_block_modal_content": {
+      "message": "Да ли сте сигурни да желите да блокирате све ресурсе са овог домена? Након блокирања, можете управљати овом опцијом у подешавањима."
+   },
+   "popup_item_block_modal_title": {
+      "message": "Блокирај домен"
+   },
+   "popup_item_block_success": {
+      "message": "Домен је успешно блокиран!"
+   },
+   "popup_item_copy": {
+      "message": "Копирај линк"
+   },
+   "popup_item_copy_error": {
+      "message": "Копирање није успело!"
+   },
+   "popup_item_copy_success": {
+      "message": "Успешно копирано!"
+   },
+   "popup_item_download": {
+      "message": "Преузми"
+   },
+   "popup_item_play": {
+      "message": "Прегледај преглед"
+   },
+   "popup_no_resource": {
+      "message": "Нема ресурса"
+   },
+   "popup_no_resource_bottom": {
+      "message": "Ако ваш циљни медиј није наведен или га не можете преузети, можете покушати следећа решења."
+   },
+   "popup_no_resource_lead": {
+      "message": "Неки видео записи могу захтевати да се почну репродуковати пре него што могу бити препознати. Ако видео још увек није ухваћен након што почне репродукција, покушајте са снимањем."
+   },
+   "popup_option": {
+      "message": "Подешавања"
+   },
+   "popup_option_block": {
+      "message": "Блокирај домен"
+   },
+   "popup_option_block_empty": {
+      "message": "Нема блокираних домена"
+   },
+   "popup_option_setup_success": {
+      "message": "Подешавања су успешно сачувана!"
+   },
+   "popup_option_size": {
+      "message": "Филтер величине"
+   },
+   "popup_option_size_max": {
+      "message": "Горња граница"
+   },
+   "popup_option_size_min": {
+      "message": "Доња граница"
+   },
+   "popup_option_size_tooltip": {
+      "message": "Ресурси са величинама испод доње границе или изнад горње границе неће бити ухваћени. Јединица је KB. Поставите 0 за без ограничења."
+   },
+   "popup_option_tip": {
+      "message": "Подешавања савета"
+   },
+   "popup_option_tip_block": {
+      "message": "Прикажи савет када блокирате домене"
+   },
+   "popup_option_tooltip": {
+      "message": "Ресурси са следећих домена неће бити ухваћени"
+   },
+   "popup_play_tip": {
+      "message": "Неки видео записи можда неће бити ухваћени ако се не репродукују."
+   },
+   "popup_record": {
+      "message": "Снимај"
+   },
+   "popup_record_mode": {
+      "message": "Режим снимања"
+   },
+   "popup_record_mode_default": {
+      "message": "Постави као подразумевани режим"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "Следећи пут када будете снимали видео записе на овом веб сајту, режим изабран овде ће се користити као подразумевани."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "Молимо изаберите режим снимања"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (режим бафера)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "Снима бафер плејера. Предност је што може убрзати процес снимања убрзавањем репродукције и прескакањем сегмената бафера. Недостатак је лошија компатибилност и можда неће добро руковати медијским токовима са специјалним структурама."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (режим снимања екрана)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "Снима екран и звук плејера. Има бољу компатибилност од MSE, али недостатак је што не може убрзати процес снимања убрзавањем репродукције или прескакањем сегмената бафера. Препоручује се за токове уживо и видео записе који се не могу снимити помоћу MSE."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "Промени режим"
+   },
+   "popup_record_no_media_tips": {
+      "message": "Није препознат видео који се може снимити. Ако видео постоји и може се репродуковати, проверите да ли је видео утишан и укључите звук!"
+   },
+   "popup_record_start": {
+      "message": "Почни снимање"
+   }
+}

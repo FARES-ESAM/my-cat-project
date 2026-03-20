@@ -1,0 +1,207 @@
+/* RTL Language Support for CatVid Extension */
+/* Supports: Arabic (ar), Hebrew (he), Persian (fa), Urdu (ur) */
+
+/* Base RTL Direction */
+[dir="rtl"] {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Popup Container RTL Layout */
+[dir="rtl"] .popup-container {
+    text-align: right;
+}
+
+[dir="rtl"] .popup-header {
+    text-align: right;
+}
+
+/* Button Groups - Reverse Order for RTL */
+[dir="rtl"] .button-group {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .popup-buttons {
+    flex-direction: row-reverse;
+}
+
+/* List Items RTL */
+[dir="rtl"] .video-list-item {
+    text-align: right;
+    padding-right: 15px;
+    padding-left: 5px;
+}
+
+[dir="rtl"] .video-info {
+    text-align: right;
+}
+
+/* Icons and Buttons RTL */
+[dir="rtl"] .download-btn {
+    margin-left: 0;
+    margin-right: 8px;
+}
+
+[dir="rtl"] .settings-btn {
+    margin-left: 0;
+    margin-right: 8px;
+}
+
+/* Form Elements RTL */
+[dir="rtl"] input[type="text"],
+[dir="rtl"] input[type="number"],
+[dir="rtl"] select {
+    text-align: right;
+}
+
+[dir="rtl"] .form-group label {
+    text-align: right;
+}
+
+/* Navigation RTL */
+[dir="rtl"] .nav-tabs {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .nav-tab {
+    margin-left: 0;
+    margin-right: 5px;
+}
+
+/* Settings Panel RTL */
+[dir="rtl"] .settings-panel {
+    text-align: right;
+}
+
+[dir="rtl"] .setting-item {
+    text-align: right;
+}
+
+[dir="rtl"] .setting-label {
+    text-align: right;
+    margin-left: 0;
+    margin-right: 10px;
+}
+
+/* Status Messages RTL */
+[dir="rtl"] .status-message {
+    text-align: right;
+}
+
+[dir="rtl"] .error-message {
+    text-align: right;
+}
+
+[dir="rtl"] .success-message {
+    text-align: right;
+}
+
+/* Technical Info - Keep LTR for URLs and technical terms */
+[dir="rtl"] .technical-info {
+    direction: ltr;
+    text-align: left;
+    unicode-bidi: embed;
+}
+
+[dir="rtl"] .url-display {
+    direction: ltr;
+    text-align: left;
+    unicode-bidi: embed;
+}
+
+[dir="rtl"] .file-size {
+    direction: ltr;
+    text-align: left;
+    unicode-bidi: embed;
+}
+
+/* Mixed Content Handling */
+[dir="rtl"] .mixed-content {
+    direction: ltr;
+    unicode-bidi: embed;
+    display: inline;
+}
+
+/* Scrollbars RTL */
+[dir="rtl"] .scrollable-content {
+    direction: rtl;
+}
+
+/* Tooltips RTL */
+[dir="rtl"] .tooltip {
+    text-align: right;
+}
+
+/* Progress Bars RTL */
+[dir="rtl"] .progress-bar {
+    direction: ltr; /* Keep progress direction consistent */
+}
+
+/* Modal Dialogs RTL */
+[dir="rtl"] .modal-content {
+    text-align: right;
+}
+
+[dir="rtl"] .modal-header {
+    text-align: right;
+}
+
+[dir="rtl"] .modal-footer {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .modal-footer .btn {
+    margin-left: 0;
+    margin-right: 10px;
+}
+
+/* Dropdown Menus RTL */
+[dir="rtl"] .dropdown-menu {
+    right: 0;
+    left: auto;
+    text-align: right;
+}
+
+[dir="rtl"] .dropdown-item {
+    text-align: right;
+}
+
+/* Responsive RTL Adjustments */
+@media (max-width: 768px) {
+    [dir="rtl"] .popup-container {
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+    
+    [dir="rtl"] .button-group {
+        flex-direction: column-reverse;
+    }
+}
+
+/* Font Adjustments for RTL Languages */
+[lang="ar"] {
+    font-family: "Noto Sans Arabic", "Arial Unicode MS", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+[lang="he"] {
+    font-family: "Noto Sans Hebrew", "Arial Unicode MS", Arial, sans-serif;
+    line-height: 1.5;
+}
+
+[lang="fa"] {
+    font-family: "Noto Sans Arabic", "Arial Unicode MS", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+[lang="ur"] {
+    font-family: "Noto Sans Arabic", "Arial Unicode MS", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Ensure proper text rendering for RTL */
+[dir="rtl"] {
+    text-rendering: optimizeLegibility;
+    -webkit-font-feature-settings: "liga", "kern";
+    font-feature-settings: "liga", "kern";
+}

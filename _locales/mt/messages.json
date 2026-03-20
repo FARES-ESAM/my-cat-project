@@ -1,0 +1,155 @@
+{
+   "manifest_browser_action": {
+      "message": "CatVid"
+   },
+   "manifest_description": {
+      "message": "Aqbad u niżżel vidjows tal-web, streams HLS u kontenut live."
+   },
+   "manifest_name": {
+      "message": "CatVid - Downloader ta' Vidjows HLS u Streaming"
+   },
+   "modal_record": {
+      "message": "Irrekordja"
+   },
+   "modal_record_end": {
+      "message": "Tmiem"
+   },
+   "modal_record_start": {
+      "message": "Ibda"
+   },
+   "popup_disable": {
+      "message": "Jiddispjaċina, ma nistgħux niżżlu l-vidjow minn din il-paġna."
+   },
+   "popup_disable_detail": {
+      "message": "Tgħallem Aktar"
+   },
+   "popup_home": {
+      "message": "Dar"
+   },
+   "popup_inject_capture_no_video": {
+      "message": "L-ebda vidjow disponibbli ma nstab!"
+   },
+   "popup_inject_capture_off": {
+      "message": "Il-qbid ibbażat fuq il-kontenut huwa attivat għal dan is-sit"
+   },
+   "popup_inject_capture_on": {
+      "message": "Attiva l-qbid ibbażat fuq il-kontenut għal dan is-sit"
+   },
+   "popup_inject_capture_tooltip": {
+      "message": "Ċerti tipi speċjali ta' playlists m3u8 jistgħu ma jiġux magħrufa awtomatikament! Li tattiva din l-għażla tippermetti l-għarfien mill-kontenut tal-paġna (jekk disponibbli). Nota: Jekk din l-għażla ma taħdimx, itfiha biex tevita li tuża aktar riżorsi tas-sistema!"
+   },
+   "popup_item_block": {
+      "message": "Iffiltra r-riżorsi kollha minn dan id-dominju"
+   },
+   "popup_item_block_error": {
+      "message": "Tista' tibblokka sa 30 dominju biss!"
+   },
+   "popup_item_block_modal_btn_confirm": {
+      "message": "Ikkonferma"
+   },
+   "popup_item_block_modal_content": {
+      "message": "Int ċert li trid tibblokka r-riżorsi kollha minn dan id-dominju? Wara li tibblokka, tista' timmaniġġja din l-għażla fis-settings."
+   },
+   "popup_item_block_modal_title": {
+      "message": "Ibblokka d-Dominju"
+   },
+   "popup_item_block_success": {
+      "message": "Id-dominju ġie bblokkjat b'suċċess!"
+   },
+   "popup_item_copy": {
+      "message": "Ikkopja l-Link"
+   },
+   "popup_item_copy_error": {
+      "message": "Il-kopjar falla!"
+   },
+   "popup_item_copy_success": {
+      "message": "Ikkopjat b'suċċess!"
+   },
+   "popup_item_download": {
+      "message": "Niżżel"
+   },
+   "popup_item_play": {
+      "message": "Aqra Preview"
+   },
+   "popup_no_resource": {
+      "message": "L-ebda riżorsa"
+   },
+   "popup_no_resource_bottom": {
+      "message": "Jekk il-midja fil-mira tiegħek mhix elenkata jew ma rnexxielekx tniżżilha, tista' tipprova s-soluzzjonijiet li ġejjin."
+   },
+   "popup_no_resource_lead": {
+      "message": "Xi vidjows jistgħu jeħtieġu li jibdew jintlagħbu qabel ma jistgħu jiġu magħrufa. Jekk il-vidjow għadu ma ġiex maqbud wara li tibda l-playback, ipprova rrekordja."
+   },
+   "popup_option": {
+      "message": "Settings"
+   },
+   "popup_option_block": {
+      "message": "Ibblokka d-Dominju"
+   },
+   "popup_option_block_empty": {
+      "message": "L-ebda dominju mblukkat"
+   },
+   "popup_option_setup_success": {
+      "message": "Is-settings ġew salvati b'suċċess!"
+   },
+   "popup_option_size": {
+      "message": "Filtru tad-Daqs"
+   },
+   "popup_option_size_max": {
+      "message": "Limitu ta' Fuq"
+   },
+   "popup_option_size_min": {
+      "message": "Limitu ta' Isfel"
+   },
+   "popup_option_size_tooltip": {
+      "message": "Riżorsi b'daqsijiet taħt il-limitu ta' isfel jew 'il fuq mil-limitu ta' fuq mhux se jiġu maqbuda. L-unità hija KB. Poġġi 0 għal ebda limitu."
+   },
+   "popup_option_tip": {
+      "message": "Settings tat-Tip"
+   },
+   "popup_option_tip_block": {
+      "message": "Uri tip meta tibblokka dominji"
+   },
+   "popup_option_tooltip": {
+      "message": "Riżorsi mill-dominji li ġejjin mhux se jiġu maqbuda"
+   },
+   "popup_play_tip": {
+      "message": "Xi vidjows jistgħu ma jiġux maqbuda jekk ma jintlagħbux."
+   },
+   "popup_record": {
+      "message": "Irrekordja"
+   },
+   "popup_record_mode": {
+      "message": "Modalità tar-Recording"
+   },
+   "popup_record_mode_default": {
+      "message": "Poġġi bħala Modalità Default"
+   },
+   "popup_record_mode_default_tooltip": {
+      "message": "Id-darba li jmiss meta tirrekordja vidjows f'dan is-sit web, il-modalità magħżula hawn fuq se tintuża bħala default."
+   },
+   "popup_record_mode_error_tips": {
+      "message": "Jekk jogħġbok agħżel modalità ta' recording"
+   },
+   "popup_record_mode_mse": {
+      "message": "MSE (Modalità Buffer)"
+   },
+   "popup_record_mode_mse_tooltip": {
+      "message": "Tirrekordja l-buffer tal-player. Il-vantaġġ tagħha huwa li tista' tħaffef il-proċess tar-recording billi tħaffef il-playback u taqbeż is-segmenti tal-buffer. L-iżvantaġġ tagħha huwa kompatibbiltà aktar fqira, u jista' ma jimmaniġġjax sew streams tal-midja b'strutturi speċjali."
+   },
+   "popup_record_mode_msr": {
+      "message": "MSR (Modalità Recording tal-Iskrin)"
+   },
+   "popup_record_mode_msr_tooltip": {
+      "message": "Tirrekordja l-iskrin u l-ħoss tal-player. Għandha kompatibbiltà aħjar minn MSE, iżda l-iżvantaġġ tagħha huwa li ma tistax tħaffef il-proċess tar-recording billi tħaffef il-playback jew taqbeż is-segmenti tal-buffer. Huwa rakkomandat għal streams live u vidjows li ma jistgħux jiġu rrekordjati bl-użu tal-MSE."
+   },
+   "popup_record_mode_switch_tooltip": {
+      "message": "Ibdel Modalità"
+   },
+   "popup_record_no_media_tips": {
+      "message": "L-ebda vidjow li jista' jiġi rrekordjar ma ġie magħruf. Jekk il-vidjow jeżisti u jista' jintlagħab, iċċekkja jekk il-vidjow huwiex muted u unmute!"
+   },
+   "popup_record_start": {
+      "message": "Ibda r-Recording"
+   }
+}

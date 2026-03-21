@@ -786,10 +786,25 @@ class Popup {
     player(videoInfo, container, resolutionEl) {
 
         const video = document.createElement("video");
-        video.autoplay = true;
+        video.playsInline = true;
         video.controls = true;
         video.style.maxWidth = "100%";
         container.appendChild(video);
+
+        // Initialize Plyr player
+        const player = new Plyr(video, {
+            controls: ['play-large', 'play', 'progress', 'current-time', 'mute', 'volume', 'fullscreen'],
+            autoplay: true,
+            muted: false,
+            clickToPlay: true
+        });
+
+// Old initialization code
+// const video = document.createElement("video");
+// video.autoplay = true;
+// video.controls = true;
+// video.style.maxWidth = "100%";
+// container.appendChild(video);
         
 
         const rules = this.creatRules(videoInfo.headers);
